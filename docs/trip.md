@@ -47,6 +47,16 @@
 - 行李**損壞要在 7 天內**、**延誤要在 21 天內**以書面通知航空公司。
 - 買票後 24 小時內取消免費（已過）。
 
+## 🚕 機場 ⇄ 飯店交通
+
+- **1/5 抵達**：17:00 落地，入境＋領行李約 1 小時，預計 18:00 左右出關。
+- **方案 A（推薦）計程車**：入境大廳外排班處。機場到市中心固定價約 **CA$50**（2026 年資料，不含小費 10–15%），上車說「2045 Peel Street, Residence Inn」。傍晚約 30–45 分鐘。
+- **方案 B 747 公車＋走路**：入境大廳（Door 28 附近）售票機買 CA$11 的 24 小時票，搭 747 往市中心，在 René-Lévesque／Peel 附近下車，沿 Peel 街往北上坡走約 700 m（10 分鐘）。帶大行李很吃力。
+- **方案 C 747＋地鐵**：747 到 Lionel-Groulx，換綠線往 Honoré-Beaugrand 坐 3 站到 Peel 站。樓梯多，不建議帶大行李。
+- **2/2 回程**：9:30 前出發，計程車請櫃台叫（約 30–40 分鐘），或 747 往機場（45–70 分鐘）。
+- REM 機場站預計 2027 年才通，這次用不到。
+- 路線圖：[開車](https://www.google.com/maps/dir/?api=1&origin=Montreal-Trudeau+International+Airport+YUL&destination=Residence+Inn+Montreal+Downtown+2045+Rue+Peel&travelmode=driving)｜[大眾運輸](https://www.google.com/maps/dir/?api=1&origin=Montreal-Trudeau+International+Airport+YUL&destination=Residence+Inn+Montreal+Downtown+2045+Rue+Peel&travelmode=transit)｜[STM 747](https://www.stm.info/en/node/206)
+
 ## 🏨 住宿：Residence Inn Montréal Downtown
 
 **方案**：Member Flexible Rate – Stay 16 Nights or Longer and Save（Marriott Bonvoy 會員價），每晚含稅約 CA$218。
