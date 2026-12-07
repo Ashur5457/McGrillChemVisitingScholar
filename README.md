@@ -8,9 +8,10 @@
 
 ## 🌐 網站
 
-👉 **[ashur5457.github.io/McGrillChemVisitingScholar](https://ashur5457.github.io/McGrillChemVisitingScholar/)**，六個分頁：
+👉 **[ashur5457.github.io/McGrillChemVisitingScholar](https://ashur5457.github.io/McGrillChemVisitingScholar/)**，七個分頁：
 
 - 🧭 [生存攻略](https://ashur5457.github.io/McGrillChemVisitingScholar/#guide)：交通、天氣、付錢與小費、手機、校園、買菜、晚上買便當、看病
+- ✈️ [行程](https://ashur5457.github.io/McGrillChemVisitingScholar/#trip)：已訂的航班與飯店、機票改退規則、行李、飯店取消與付款、Marriott 會員福利、出發前待辦
 - 🏨 [住宿](https://ashur5457.github.io/McGrillChemVisitingScholar/#lodging)：互動地圖＋可排序比較表
 - 🍜 [美食](https://ashur5457.github.io/McGrillChemVisitingScholar/#food)：推薦餐點與價格、可依類別篩選（含「便當・熟食」「市區必吃」）
 - 🛒 [超市](https://ashur5457.github.io/McGrillChemVisitingScholar/#grocery)：15 家超市・藥妝・酒類專賣的特色商品、適合買什麼、注意事項
@@ -29,7 +30,7 @@
 | ✈️ 回程 | 2/2（二）Air Canada AC 5，蒙特婁 12:40 → 成田 2/3 16:30 |
 
 機票是 Economy Comfort：**改期免手續費、可全額退款、免費托運 2 件 23 kg、免費選座**。飯店有免費早餐、完整廚房、24 小時健身房；28 晚可拿 Marriott Bonvoy Gold 資格。回程當天要早點出發。
-權益與注意事項 👉 [`docs/trip.md`](docs/trip.md)
+權益與注意事項 👉 [網站 ✈️ 行程分頁](https://ashur5457.github.io/McGrillChemVisitingScholar/#trip)｜[`docs/trip.md`](docs/trip.md)
 
 ## 🗓️ 條件
 
