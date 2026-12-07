@@ -345,6 +345,9 @@
     <article class="chap hl" id="t-move">
       <div class="glyph"><div class="num">04</div><div class="big">移</div><div class="kicker">AIRPORT ⇄ HOTEL</div></div>
       <div class="body"><h2>🚕 機場 ⇄ 飯店：配合 1/5 和 2/2 的時間</h2><p class="lead">機場在市區西邊約 20 公里，飯店在 Peel 街、Peel 地鐵站旁。你搭的是 Air Canada，所以除了計程車和 747，還能用 <b>Air Canada City Shuttle</b>（市中心 Palais des congrès ⇄ 機場，CA$9＋稅，只限 Air Canada 旅客）。</p>
+        <div id="map-trip" class="map" role="region" aria-label="機場到飯店交通地圖"></div>
+        <div class="legend" id="trip-legend"></div>
+        <p class="note">點地圖上的標記可以看說明和 Google Maps 連結。線條是示意，實際路線請點 Google Maps。</p>
         <div class="stats"><div class="stat"><b>CA$49.45</b><span>計程車 機場→市中心固定價（5–23 點）</span></div><div class="stat"><b>CA$9</b><span>AC City Shuttle（＋稅）</span></div><div class="stat"><b>CA$11.25</b><span>747 用的 24 小時票</span></div></div>
         <ul class="items">
           <li><h3>🛬 1/5（二）抵達：時間表</h3><p><b>17:00</b> 落地 → <b>17:15–18:30</b> 走到入境大廳、自助機、邊境官員 → 如果被請去移民櫃台辦 Visitor Record，<b>再加 1–3 小時</b>（小紅書 2026 年有人排了 3 小時）→ 領行李出關，大約 <b>18:30–21:00</b>。這時天已黑、常在零下，<b>推薦直接搭計程車</b>，大約 30–40 分鐘到飯店。</p></li>
@@ -633,7 +636,32 @@ function clickToFocus(el, sel, fn) { el.addEventListener("click", e => { if (e.t
   const r = e.target.closest(sel); if (r) fn(r.dataset.name); }); }
 
 INIT.health = () => {};
-INIT.trip = () => {};
+INIT.trip = () => {
+  const gq = q => `<a href="${gmap(q)}" target="_blank" rel="noopener">Google Maps ↗</a>`;
+  const P = {
+    yulArr: [45.4573, -73.7508, "✈️ YUL 入境大廳", "出關後：<b>Door 23</b> 計程車排班、<b>Door 28</b> 747 公車站牌（售票機在國際線入境大廳）", "Montreal-Trudeau International Airport international arrivals"],
+    yulDep: [45.4583, -73.7488, "✈️ YUL 出發層 Door 7", "Air Canada City Shuttle 上下車處（往返 Palais des congrès）；2/2 計程車也停出發層", "Montreal-Trudeau International Airport departures"],
+    p4: [45.4560, -73.7462, "🚗 P4 停車樓", "Uber／Lyft 上車處；Door 20 有免費接駁車", "YUL P4 parking Montreal-Trudeau"],
+    lg: [45.4829, -73.5799, "🚇 Lionel-Groulx 站", "747 ⇄ 地鐵轉乘：747 站牌在 <b>Avenue Atwater 出口</b>旁。去程搭綠線往 <b>Honoré-Beaugrand</b>，回程往 <b>Angrignon</b>", "Lionel-Groulx metro station Montreal"],
+    peel: [45.5009, -73.5749, "🚇 Peel 站（綠線）", "離飯店走路幾分鐘", "Peel metro station Montreal"],
+    rl: [45.4978, -73.5696, "🚌 747：René-Lévesque／Peel", "747 市中心的站。往飯店沿 Peel 街往北上坡約 700 m", "Boulevard René-Lévesque Ouest et Rue Peel Montreal"],
+    pal: [45.5038, -73.5605, "🚌 Palais des congrès", "Air Canada City Shuttle 市中心站（CA$9＋稅，只限 Air Canada 旅客）", "Palais des congrès de Montréal"],
+    hotel: [45.501465, -73.57542, "🏨 Residence Inn（2045 Rue Peel）", "已訂 1/5–2/2，16:00 入住、12:00 退房", "Residence Inn Montreal Downtown 2045 Rue Peel"],
+    chem: [CHEM.lat, CHEM.lng, "🧪 Otto Maass 化學館", "801 Sherbrooke St W", "Otto Maass Chemistry Building McGill"],
+  };
+  const map = MAPS.trip = baseMap("map-trip", CHEM, 11);
+  const pop = ([, , t, d, q]) => `<b>${t}</b><br>${d}<br>${gq(q)}`;
+  const color = { yulArr: "--red", yulDep: "--red", p4: "--muted", lg: "--bento", peel: "--bento", rl: "--food", pal: "--city", hotel: "--ink", chem: "--red" };
+  Object.entries(P).forEach(([k, p]) => (k === "hotel" || k === "chem" ? square([p[0], p[1]], css(color[k]), pop(p), map)
+    : L.circleMarker([p[0], p[1]], { radius: 8, color: "#fff", weight: 2, fillColor: css(color[k]) || "#555", fillOpacity: 1 }).addTo(map).bindPopup(pop(p))));
+  const line = (keys, c, dash) => L.polyline(keys.map(k => [P[k][0], P[k][1]]), { color: css(c) || "#555", weight: 4, opacity: .8, dashArray: dash }).addTo(map);
+  line(["yulArr", "lg"], "--food"); line(["lg", "rl"], "--food", "2 8");
+  line(["lg", "peel"], "--bento"); line(["rl", "hotel"], "--muted", "2 6");
+  line(["yulDep", "pal"], "--city", "10 6"); line(["yulArr", "hotel"], "--ink", "1 10");
+  map.fitBounds(Object.values(P).map(p => [p[0], p[1]]), { padding: [24, 24] });
+  const dot = (c, t, dash) => `<span><i class="dot" style="background:var(${c})${dash ? ";opacity:.6" : ""}"></i>${t}</span>`;
+  $("#trip-legend").innerHTML = dot("--food", "747 公車") + dot("--bento", "地鐵綠線") + dot("--city", "AC City Shuttle") + dot("--ink", "計程車（直達）") + dot("--muted", "步行");
+};
 
 /* guide */
 INIT.guide = async () => {
