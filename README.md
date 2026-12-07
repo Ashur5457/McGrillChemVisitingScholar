@@ -11,8 +11,8 @@
 👉 **[ashur5457.github.io/McGrillChemVisitingScholar](https://ashur5457.github.io/McGrillChemVisitingScholar/)**，七個分頁：
 
 - 🧭 [生存攻略](https://ashur5457.github.io/McGrillChemVisitingScholar/#guide)：交通、天氣、付錢與小費、手機、校園、買菜、晚上買便當、看病
-- ✈️ [行程](https://ashur5457.github.io/McGrillChemVisitingScholar/#trip)：已訂的航班與飯店、機票改退規則、行李、飯店取消與付款、Marriott 會員福利、出發前待辦
-- 🏨 [住宿](https://ashur5457.github.io/McGrillChemVisitingScholar/#lodging)：互動地圖＋可排序比較表
+- ✈️ [行程](https://ashur5457.github.io/McGrillChemVisitingScholar/#trip)：已訂的航班與行程一覽、機票改退規則、行李、機場時間、出發前待辦
+- 🏨 [住宿](https://ashur5457.github.io/McGrillChemVisitingScholar/#lodging)：已訂的 Residence Inn（取消、付款、Marriott 會員福利、設施）＋訂房前的互動地圖與比較表
 - 🍜 [美食](https://ashur5457.github.io/McGrillChemVisitingScholar/#food)：推薦餐點與價格、可依類別篩選（含「便當・熟食」「市區必吃」）
 - 🛒 [超市](https://ashur5457.github.io/McGrillChemVisitingScholar/#grocery)：15 家超市・藥妝・酒類專賣的特色商品、適合買什麼、注意事項
 - 🎡 [遊玩](https://ashur5457.github.io/McGrillChemVisitingScholar/#fun)：2027 年 1–2 月週末活動、博物館／動物園票價、渥太華兩日遊、多倫多大學 Acceleration Consortium
