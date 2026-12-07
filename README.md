@@ -8,10 +8,11 @@
 
 ## 🌐 網站
 
-👉 **[ashur5457.github.io/McGrillChemVisitingScholar](https://ashur5457.github.io/McGrillChemVisitingScholar/)**，八個分頁：
+👉 **[ashur5457.github.io/McGrillChemVisitingScholar](https://ashur5457.github.io/McGrillChemVisitingScholar/)**，九個分頁：
 
 - 🧭 [生存攻略](https://ashur5457.github.io/McGrillChemVisitingScholar/#guide)：交通、天氣、付錢與小費、手機、校園、買菜、晚上買便當、看病
 - ✈️ [行程](https://ashur5457.github.io/McGrillChemVisitingScholar/#trip)：已訂的航班與行程一覽、機票改退規則、行李、機場時間、出發前待辦
+- 🧳 [行前](https://ashur5457.github.io/McGrillChemVisitingScholar/#prep)：蒙特婁 1 月有多冷、Uniqlo 洋蔥式穿法夠不夠、日本買得到的防水包踝短靴、行李清單、小紅書與脆的經驗
 - 🏫 [McGill](https://ashur5457.github.io/McGrillChemVisitingScholar/#campus)：訪問學者要遵守的規定（WHMIS、實驗室安全訓練、夜間門禁）、化學系規定、可用的權益（Wi-Fi、圖書館、健身房）、校園地圖、要問系辦的問題
 - 🏨 [住宿](https://ashur5457.github.io/McGrillChemVisitingScholar/#lodging)：已訂的 Residence Inn（取消、付款、Marriott 會員福利、設施）＋訂房前的互動地圖與比較表
 - 🍜 [美食](https://ashur5457.github.io/McGrillChemVisitingScholar/#food)：推薦餐點與價格、可依類別篩選（含「便當・熟食」「市區必吃」）
