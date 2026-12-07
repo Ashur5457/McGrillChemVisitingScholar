@@ -47,15 +47,32 @@
 - 行李**損壞要在 7 天內**、**延誤要在 21 天內**以書面通知航空公司。
 - 買票後 24 小時內取消免費（已過）。
 
+## 🛂 YUL 入境流程
+
+- **出發前（選用）**：起飛前 72 小時內用 ArriveCAN 做 [Advance Declaration](https://www.canada.ca/en/border-services-agency/services/arrivecan)，到自助機只要確認，可走快速通道。
+- **1.** 下機跟著 Arrivals 走到 CBSA 入境大廳。
+- **2.** 自助機（Primary Inspection Kiosk）：選英文 → 掃護照 → 拍照 →（需要時按指紋）→ 回答海關問題 → 印收據（[CBSA 說明](https://cbsa-asfc.gc.ca/services/border-tech-frontiere/how-comment-eng.html)）。
+- **3.** 拿收據給邊境官員，說明是 McGill visiting researcher、要用 120 天研究豁免，出示邀請信和 Appendix A；可能被請到移民櫃台辦 Visitor Record（IMM 1097），離開前確認註記。見 [immigration.md](immigration.md)。
+- **4.** 領 2 件行李，收據交給出口官員。出關後：計程車 Door 23、747 Door 28。
+- 排隊 15 分鐘到數小時都有可能，**抓 1–2 小時**。
+
 ## 🚕 機場 ⇄ 飯店交通
 
-- **1/5 抵達**：17:00 落地，入境＋領行李約 1 小時，預計 18:00 左右出關。
-- **方案 A（推薦）計程車**：入境大廳外排班處。機場到市中心固定價約 **CA$50**（2026 年資料，不含小費 10–15%），上車說「2045 Peel Street, Residence Inn」。傍晚約 30–45 分鐘。
-- **方案 B 747 公車＋走路**：入境大廳（Door 28 附近）售票機買 CA$11 的 24 小時票，搭 747 往市中心，在 René-Lévesque／Peel 附近下車，沿 Peel 街往北上坡走約 700 m（10 分鐘）。帶大行李很吃力。
-- **方案 C 747＋地鐵**：747 到 Lionel-Groulx，換綠線往 Honoré-Beaugrand 坐 3 站到 Peel 站。樓梯多，不建議帶大行李。
+- **1/5 抵達**：17:00 落地，大約 18:00–19:00 出關，天已黑、常在零下。
+- **方案 A（推薦）計程車**：Door 23 排班處。機場到市中心固定價 **5–23 點 CA$49.45、23–5 點 CA$56.70**（[蒙特婁觀光局](https://mtl.org/en/experience/airport-yul-guide)，不含小費 10–15%），現金、信用卡都收。上車說「2045 Peel Street, Residence Inn」。
+- **方案 B 747 公車＋走路**：國際線入境大廳售票機買 **CA$11.25 的 24 小時票**（公車、地鐵 24 小時無限搭），Door 28 搭 747 往市中心，在 René-Lévesque／Peel 附近下車，沿 Peel 街往北上坡走約 700 m（10 分鐘）。帶大行李很吃力。
+- **方案 C 747＋地鐵**：747 到 Lionel-Groulx（約 25–40 分鐘），換綠線往 Honoré-Beaugrand 坐 3 站（Atwater → Guy-Concordia → Peel）。樓梯多，不建議帶大行李。
 - **2/2 回程**：9:30 前出發，計程車請櫃台叫（約 30–40 分鐘），或 747 往機場（45–70 分鐘）。
 - REM 機場站預計 2027 年才通，這次用不到。
 - 路線圖：[開車](https://www.google.com/maps/dir/?api=1&origin=Montreal-Trudeau+International+Airport+YUL&destination=Residence+Inn+Montreal+Downtown+2045+Rue+Peel&travelmode=driving)｜[大眾運輸](https://www.google.com/maps/dir/?api=1&origin=Montreal-Trudeau+International+Airport+YUL&destination=Residence+Inn+Montreal+Downtown+2045+Rue+Peel&travelmode=transit)｜[STM 747](https://www.stm.info/en/node/206)
+
+## 🚇 公車和地鐵怎麼搭
+
+1. **買票**：售票機收現金、金融卡、Visa、Mastercard。先用 24 小時票，之後買實體 OPUS 卡加值。
+2. **公車**：前門上車，票卡放讀卡機感應；沒卡只能投剛好的硬幣。下車拉繩或按鈕，後門下。
+3. **地鐵**：閘門感應進站，看「路線顏色＋終點站名」選月台（綠線往 Honoré-Beaugrand 往東、往 Angrignon 往西），出站不用刷。
+4. **轉乘**：單程票刷第一次後 [120 分鐘內](https://stm.info/en/validate)可免費轉乘。
+5. **查班次**：Google Maps、Transit App、STM App。747 24 小時營運、約 10–15 分鐘一班，下雪會誤點。
 
 ## 🏨 住宿：Residence Inn Montréal Downtown
 
