@@ -11,7 +11,7 @@
 | 2/2（二） | 12:00 前退房 | 共 28 晚 |
 | 2/2（二） | 12:40 蒙特婁 YUL 出發 → 2/3（三）16:30 成田 T1 抵達 | Air Canada **AC 5**，波音 777-300ER，飛行 13 小時 50 分 |
 
-> ⚠️ **2/2 回程很趕**：飛機 12:40 起飛，國際線 **60 分鐘前**就截止報到和托運，所以最晚 11:40 要辦完。建議 **9:30 前退房出發**。747 機場公車到機場約 45–70 分鐘（冬天路況差會更久），帶兩件大行李可以考慮搭計程車（市中心到機場固定價，出發前查最新價格）。退房前一晚就先跟櫃台要好收據。
+> ⚠️ **2/2 回程很趕**：飛機 12:40 起飛，國際線 **60 分鐘前**就截止報到和托運，所以最晚 11:40 要辦完。建議 **9:00 從飯店出發**。747 機場公車到機場約 45–70 分鐘（冬天路況差會更久），帶兩件大行李可以考慮搭計程車（市中心到機場固定價，出發前查最新價格）。退房前一晚就先跟櫃台要好收據。
 
 ## ✈️ 機票：Air Canada Economy Comfort
 
@@ -55,16 +55,28 @@
 - **3.** 拿收據給邊境官員，說明是 McGill visiting researcher、要用 120 天研究豁免，出示邀請信和 Appendix A；可能被請到移民櫃台辦 Visitor Record（IMM 1097），離開前確認註記。見 [immigration.md](immigration.md)。
 - **4.** 領 2 件行李，收據交給出口官員。出關後：計程車 Door 23、747 Door 28。
 - 排隊 15 分鐘到數小時都有可能，**抓 1–2 小時**。
+- 過來人分享（小紅書 2026）：排隊別滑手機、入境區禁止拍照，手機別放櫃台；回答前後一致（例如以前來過加拿大沒）；邀請信先檢查拼字，有人因此在移民櫃台排了 3 小時；新鮮蔬果肉類要申報。
 
-## 🚕 機場 ⇄ 飯店交通
+## 🚕 機場 ⇄ 飯店：配合 1/5 和 2/2
 
-- **1/5 抵達**：17:00 落地，大約 18:00–19:00 出關，天已黑、常在零下。
-- **方案 A（推薦）計程車**：Door 23 排班處。機場到市中心固定價 **5–23 點 CA$49.45、23–5 點 CA$56.70**（[蒙特婁觀光局](https://mtl.org/en/experience/airport-yul-guide)，不含小費 10–15%），現金、信用卡都收。上車說「2045 Peel Street, Residence Inn」。
-- **方案 B 747 公車＋走路**：國際線入境大廳售票機買 **CA$11.25 的 24 小時票**（公車、地鐵 24 小時無限搭），Door 28 搭 747 往市中心，在 René-Lévesque／Peel 附近下車，沿 Peel 街往北上坡走約 700 m（10 分鐘）。帶大行李很吃力。
-- **方案 C 747＋地鐵**：747 到 Lionel-Groulx（約 25–40 分鐘），換綠線往 Honoré-Beaugrand 坐 3 站（Atwater → Guy-Concordia → Peel）。樓梯多，不建議帶大行李。
-- **2/2 回程**：9:30 前出發，計程車請櫃台叫（約 30–40 分鐘），或 747 往機場（45–70 分鐘）。
-- REM 機場站預計 2027 年才通，這次用不到。
-- 路線圖：[開車](https://www.google.com/maps/dir/?api=1&origin=Montreal-Trudeau+International+Airport+YUL&destination=Residence+Inn+Montreal+Downtown+2045+Rue+Peel&travelmode=driving)｜[大眾運輸](https://www.google.com/maps/dir/?api=1&origin=Montreal-Trudeau+International+Airport+YUL&destination=Residence+Inn+Montreal+Downtown+2045+Rue+Peel&travelmode=transit)｜[STM 747](https://www.stm.info/en/node/206)
+**1/5 抵達**：17:00 落地 → 17:15–18:30 自助機＋邊境官員 → 若要去移民櫃台辦 Visitor Record 再加 1–3 小時 → 約 18:30–21:00 出關。天黑又冷，推薦計程車。
+
+| 1/5 方案 | 怎麼搭 | 費用 | 備註 |
+|---|---|---|---|
+| A 計程車（推薦） | Door 23 排班處 → 飯店，30–40 分 | 固定價 CA$49.45（23–5 點 CA$56.70）＋小費 | [蒙特婁觀光局](https://mtl.org/en/experience/airport-yul-guide) |
+| B Uber／Lyft | 跟 Ground Transportation 指標到 P4（或 Door 20 免費接駁車） | 浮動 | 小紅書 2026-07 |
+| C 747＋地鐵 | 售票機買 24 小時票 → Door 28 搭 747 → Lionel-Groulx → 綠線往 Honoré-Beaugrand 3 站到 Peel | CA$11.25 | Lionel-Groulx 有入口沒電梯 |
+| D 747＋走路 | 747 到 René-Lévesque／Peel → Peel 街上坡 700 m | CA$11.25 | 大行李吃力 |
+
+**2/2 回程**：12:40 起飛、11:40 報到截止 → 10:00 前到機場 → **9:00 從飯店出發**。
+
+| 2/2 方案 | 怎麼搭 | 出發時間 | 費用 |
+|---|---|---|---|
+| A 計程車（推薦） | 請櫃台叫車，直達出發層 | 9:00 | 跳表約 CA$45–55 |
+| B [Air Canada City Shuttle](https://www.aircanada.com/media/air-canada-launches-fast-frequent-city-shuttle-between-downtown-montr%C3%A9al-and-montr%C3%A9al-trudeau-airport/) | 計程車到 Palais des congrès（10 分）→ 9:00 或 9:30 的車，約 30 分到出發層 Door 7 | 8:45 | CA$9＋稅（限 Air Canada 旅客，在 montreal.landline.com 訂） |
+| C 地鐵＋747 | Peel 綠線往 Angrignon 3 站 → Lionel-Groulx Avenue Atwater 出口右轉搭 747，約 30 分 | 8:15 | CA$11.25 |
+
+REM 機場站預計 2027 年才通，這次用不到。路線圖：[開車](https://www.google.com/maps/dir/?api=1&origin=Montreal-Trudeau+International+Airport+YUL&destination=Residence+Inn+Montreal+Downtown+2045+Rue+Peel&travelmode=driving)｜[大眾運輸](https://www.google.com/maps/dir/?api=1&origin=Montreal-Trudeau+International+Airport+YUL&destination=Residence+Inn+Montreal+Downtown+2045+Rue+Peel&travelmode=transit)｜[STM 747](https://www.stm.info/en/node/206)
 
 ## 🚇 公車和地鐵怎麼搭
 
@@ -106,4 +118,4 @@
 - [ ] Marriott：下載 Bonvoy App，出發前用 App 辦入住
 - [ ] 信用卡額度：飯店預先授權＋旅途花費
 - [ ] 如果要改日期：機票改期免手續費；飯店 **1/2 17:59 前**可免費取消或修改
-- [ ] 2/2 回程：前一晚整理行李、要收據，當天 9:30 前出發
+- [ ] 2/2 回程：前一晚整理行李、要收據（搭 City Shuttle 要先訂位），當天 9:00 從飯店出發
