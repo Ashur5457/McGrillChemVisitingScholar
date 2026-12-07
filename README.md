@@ -19,12 +19,23 @@
 舊的 `food.html` 連結會自動轉到美食分頁。
 - 📍 **想放進自己的 Google 地圖**：下載 [`places.kml`](places.kml)（住宿）或 [`food.kml`](food.kml)（餐廳・超市），到 [Google 我的地圖](https://www.google.com/maps/d/) 建新地圖 →「匯入」即可
 
+## ✅ 已確定行程（2026-12-07）
+
+| | 內容 |
+|---|---|
+| ✈️ 去程 | 1/5（二）Air Canada AC 6，成田 18:45 → 蒙特婁 17:00 |
+| 🏨 住宿 | Residence Inn Montréal Downtown，1/5–2/2 共 28 晚（1/2 17:59 前免費取消、到店付款） |
+| ✈️ 回程 | 2/2（二）Air Canada AC 5，蒙特婁 12:40 → 成田 2/3 16:30 |
+
+機票是 Economy Comfort：**改期免手續費、可全額退款、免費托運 2 件 23 kg、免費選座**。飯店有免費早餐、完整廚房、24 小時健身房；28 晚可拿 Marriott Bonvoy Gold 資格。回程當天要早點出發。
+權益與注意事項 👉 [`docs/trip.md`](docs/trip.md)
+
 ## 🗓️ 條件
 
 | 項目 | 內容 |
 |---|---|
 | 🏢 工作地點 | Otto Maass Chemistry Building, 801 Sherbrooke St W |
-| 📅 期間 | 冬季（1–2 月），約 5 週 |
+| 📅 期間 | 2027/1/5–2/2（28 晚） |
 | 🚶 通勤 | 走路，最好 10 分鐘以內 |
 | 🍳 生活 | 想自己煮飯（要有爐台）、有健身房更好 |
 | 💴 預算 | 含稅每晚 ≤ CAD 310 |
@@ -109,6 +120,7 @@ McGrillChemVisitingScholar/
 ├── tools/
 │   └── build_docs.py    # 從 data/ 重新產生 docs/*.md 和 food.kml
 └── docs/
+    ├── trip.md          # 已訂機票＋住宿的權益與注意事項
     ├── guide.md         # 生存攻略（Markdown 版）
     ├── accommodation.md # 住宿詳細比較與小紅書筆記摘要
     ├── food.md          # 餐廳表格
@@ -123,4 +135,4 @@ McGrillChemVisitingScholar/
 
 ---
 
-*Last updated: 2026-11-09*
+*Last updated: 2026-12-07*

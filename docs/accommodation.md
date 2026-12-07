@@ -1,5 +1,7 @@
 # 🏨 住宿比較：McGill 化學館步行圈
 
+> ✅ **已訂（2026-11-20）：Residence Inn Montréal Downtown，1/5–2/2 共 28 晚**，Member Flexible Rate（住 16 晚以上），每晚含稅約 CA$218，1/2 17:59 前免費取消、到店付款。權益與注意事項 👉 [trip.md](trip.md)。以下是訂房前的比較，保留作參考。
+
 價格：**2026-11-09 各家官網查價，1/5 入住、2/9 退房（35 晚）、1 人，含稅**。
 
 條件：**走路到 [Otto Maass Chemistry Building（801 Sherbrooke St W）](https://www.google.com/maps/search/?api=1&query=Otto+Maass+Chemistry+Building+McGill)**、冬季住約 5 週、含稅每晚 ≤ **CAD 310**、能自己下廚、有健身房、禁菸、不附早餐、暖氣夠熱、要有正式收據。
@@ -168,10 +170,10 @@
 
 - [x] 查官網含稅價（2026-11-09：Le Cantlie 184–198（20/20 優惠）、Residence Inn 206、L'Appartement 215）
 - [x] 確認房型有爐台（Le Cantlie 要選 Deluxe Studio）
-- [ ] 選**可免費取消**的方案（日期可能變動）
+- [x] 選**可免費取消**的方案（Residence Inn：1/2 17:59 前免費取消）
 - [ ] 收據要能看出房間費、有沒有含早餐，抬頭寫上報帳單位與姓名
 - [ ] 一月暖氣是否正常（尤其 L'Appartement）；請飯店安排不在邊間的房間、問能否借電暖器
-- [ ] 連續住超過 31 天免 3.5% 住宿稅：訂房後寫信請飯店扣掉（聯邦稅、省稅照付）
+- [x] ~~連續住超過 31 天免 3.5% 住宿稅~~：最後訂 28 晚，不適用
 - [ ] 問打掃頻率、洗衣房、代收包裹
 
 已移除：Campus1 MTL（冬天不當飯店營業）、Delta Hotels Montréal（Google Maps 標示暫停營業）、Hyatt Place Montréal Downtown（離化學館走路超過 20 分鐘，小紅書評價差）。
