@@ -8,15 +8,16 @@
 
 ## 🌐 網站
 
-👉 **[ashur5457.github.io/McGrillChemVisitingScholar](https://ashur5457.github.io/McGrillChemVisitingScholar/)**，七個分頁：
+👉 **[ashur5457.github.io/McGrillChemVisitingScholar](https://ashur5457.github.io/McGrillChemVisitingScholar/)**，八個分頁：
 
 - 🧭 [生存攻略](https://ashur5457.github.io/McGrillChemVisitingScholar/#guide)：交通、天氣、付錢與小費、手機、校園、買菜、晚上買便當、看病
 - ✈️ [行程](https://ashur5457.github.io/McGrillChemVisitingScholar/#trip)：已訂的航班與行程一覽、機票改退規則、行李、機場時間、出發前待辦
+- 🏫 [McGill](https://ashur5457.github.io/McGrillChemVisitingScholar/#campus)：訪問學者要遵守的規定（WHMIS、實驗室安全訓練、夜間門禁）、化學系規定、可用的權益（Wi-Fi、圖書館、健身房）、校園地圖、要問系辦的問題
 - 🏨 [住宿](https://ashur5457.github.io/McGrillChemVisitingScholar/#lodging)：已訂的 Residence Inn（取消、付款、Marriott 會員福利、設施）＋訂房前的互動地圖與比較表
 - 🍜 [美食](https://ashur5457.github.io/McGrillChemVisitingScholar/#food)：推薦餐點與價格、可依類別篩選（含「便當・熟食」「市區必吃」）
 - 🛒 [超市](https://ashur5457.github.io/McGrillChemVisitingScholar/#grocery)：15 家超市・藥妝・酒類專賣的特色商品、適合買什麼、注意事項
 - 🎡 [遊玩](https://ashur5457.github.io/McGrillChemVisitingScholar/#fun)：2027 年 1–2 月週末活動、博物館／動物園票價、渥太華兩日遊、多倫多大學 Acceleration Consortium
-- 🏥 [保險・就醫](https://ashur5457.github.io/McGrillChemVisitingScholar/#health)：生病先打哪支電話、用海外旅行險看病的步驟、專線電話、要先自付的情況、看病英文、回國理賠
+- 🏥 [保險・就醫](https://ashur5457.github.io/McGrillChemVisitingScholar/#health)：附近醫院・診所・藥局地圖、生病先打哪支電話、用海外旅行險看病的步驟、專線電話、要先自付的情況、看病英文、回國理賠
 
 舊的 `food.html` 連結會自動轉到美食分頁。
 - 📍 **想放進自己的 Google 地圖**：下載 [`places.kml`](places.kml)（住宿）或 [`food.kml`](food.kml)（餐廳・超市），到 [Google 我的地圖](https://www.google.com/maps/d/) 建新地圖 →「匯入」即可
