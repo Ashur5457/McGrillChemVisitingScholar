@@ -12,7 +12,7 @@
    "src": [
     "McGill周边美食合集①（2021）"
    ],
-   "walk_hotel": 8,
+   "walk_hotel": 7,
    "dishes": [
     [
      "Margherita 披薩",
@@ -40,7 +40,7 @@
    "src": [
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 8,
+   "walk_hotel": 7,
    "dishes": [
     [
      "壽司",
@@ -72,7 +72,7 @@
    "src": [
     "McGill周边美食合集①（2021）"
    ],
-   "walk_hotel": 4,
+   "walk_hotel": 3,
    "dishes": [
     [
      "蘭州牛肉拉麵",
@@ -104,7 +104,7 @@
    "src": [
     "McGill周边美食合集①（2021）"
    ],
-   "walk_hotel": 4,
+   "walk_hotel": 3,
    "dishes": [
     [
      "咖啡",
@@ -152,7 +152,7 @@
    "src": [
     "McGill周边美食合集①（2021）"
    ],
-   "walk_hotel": 10,
+   "walk_hotel": 9,
    "dishes": [
     [
      "炸雞排",
@@ -185,7 +185,7 @@
     "McGill周边美食合集①（2021）",
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 3,
+   "walk_hotel": 2,
    "dishes": [
     [
      "咖哩飯",
@@ -217,7 +217,7 @@
    "src": [
     "McGill周边美食合集①（2021）"
    ],
-   "walk_hotel": 5,
+   "walk_hotel": 4,
    "dishes": [
     [
      "抹茶拿鐵",
@@ -269,7 +269,7 @@
    "src": [
     "McGill周边美食合集②（2023）"
    ],
-   "walk_hotel": 8,
+   "walk_hotel": 7,
    "dishes": [
     [
      "拌飯",
@@ -301,7 +301,7 @@
    "src": [
     "McGill周边美食合集②（2023）"
    ],
-   "walk_hotel": 4,
+   "walk_hotel": 2,
    "dishes": [
     [
      "Brunch",
@@ -329,7 +329,7 @@
    "src": [
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 4,
+   "walk_hotel": 3,
    "dishes": [
     [
      "煙燻肉班尼迪克蛋",
@@ -413,7 +413,7 @@
    "src": [
     "McGill周边美食合集②（2023）"
    ],
-   "walk_hotel": 7,
+   "walk_hotel": 6,
    "dishes": [
     [
      "各家名店攤位",
@@ -437,7 +437,7 @@
    "src": [
     "McGill周边美食合集②（2023）"
    ],
-   "walk_hotel": 9,
+   "walk_hotel": 7,
    "dishes": [
     [
      "Cortado",
@@ -465,7 +465,7 @@
    "src": [
     "McGill周边美食合集②（2023）"
    ],
-   "walk_hotel": 4,
+   "walk_hotel": 5,
    "dishes": [
     [
      "啤酒",
@@ -493,7 +493,7 @@
    "src": [
     "蒙特利尔美食（1）（2）"
    ],
-   "walk_hotel": 7,
+   "walk_hotel": 6,
    "dishes": [
     [
      "日式起司蛋糕",
@@ -521,7 +521,7 @@
    "src": [
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 10,
+   "walk_hotel": 9,
    "dishes": [
     [
      "牛肉拌飯",
@@ -561,7 +561,7 @@
     "bento"
    ],
    "walk": 5,
-   "walk_hotel": 9
+   "walk_hotel": 7
   },
   {
    "name": "Opiano",
@@ -576,7 +576,7 @@
     "McGill周边美食合集①（2021）",
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 1,
+   "walk_hotel": 2,
    "dishes": [
     [
      "脊骨湯（豬骨湯）配飯",
@@ -630,7 +630,7 @@
    "area": "near",
    "tags": [],
    "walk": 6,
-   "walk_hotel": 1
+   "walk_hotel": 2
   },
   {
    "name": "Presotea 鮮茶道",
@@ -645,7 +645,7 @@
     "McGill周边美食合集①（2021）",
     "McGill周边美食合集②（2023）"
    ],
-   "walk_hotel": 6,
+   "walk_hotel": 4,
    "dishes": [
     [
      "芒果蘆薈",
@@ -673,7 +673,7 @@
    "src": [
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 3,
+   "walk_hotel": 2,
    "dishes": [
     [
      "葡式蛋撻",
@@ -705,7 +705,7 @@
    "src": [
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 9,
+   "walk_hotel": 7,
    "dishes": [
     [
      "超大豬腳飯",
@@ -747,7 +747,7 @@
    "area": "near",
    "tags": [],
    "walk": 7,
-   "walk_hotel": 11
+   "walk_hotel": 10
   },
   {
    "name": "Alto Restaurant",
@@ -761,7 +761,7 @@
    "src": [
     "McGill周边美食合集①（2021）"
    ],
-   "walk_hotel": 15,
+   "walk_hotel": 14,
    "dishes": [
     [
      "Poutine（推臘腸 poutine）",
@@ -789,7 +789,7 @@
    "src": [
     "McGill周边美食合集①（2021）"
    ],
-   "walk_hotel": 1,
+   "walk_hotel": 2,
    "dishes": [
     [
      "Taj 綜合拼盤",
@@ -817,7 +817,7 @@
    "src": [
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 3,
+   "walk_hotel": 2,
    "dishes": [
     [
      "半雞套餐",
@@ -845,7 +845,7 @@
    "src": [
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 4,
+   "walk_hotel": 3,
    "dishes": [
     [
      "馬賽海鮮湯",
@@ -905,7 +905,7 @@
    "src": [
     "蒙特利尔美食（1）（2）"
    ],
-   "walk_hotel": 7,
+   "walk_hotel": 5,
    "dishes": [
     [
      "煙燻肉三明治套餐",
@@ -949,7 +949,7 @@
     "bento"
    ],
    "walk": 8,
-   "walk_hotel": 3
+   "walk_hotel": 2
   },
   {
    "name": "Deville Dinerbar",
@@ -991,7 +991,7 @@
    "src": [
     "McGill周边美食合集②（2023）"
    ],
-   "walk_hotel": 7,
+   "walk_hotel": 6,
    "dishes": [
     [
      "雞肉 poutine",
@@ -1033,7 +1033,7 @@
    "area": "near",
    "tags": [],
    "walk": 10,
-   "walk_hotel": 3
+   "walk_hotel": 4
   },
   {
    "name": "Soufflé",
@@ -1047,7 +1047,7 @@
    "src": [
     "McGill周边美食合集③（2024）"
    ],
-   "walk_hotel": 13,
+   "walk_hotel": 12,
    "dishes": [
     [
      "日式輕乳酪蛋糕（小）",
@@ -1071,7 +1071,7 @@
    "src": [
     "McGill周边美食合集②（2023）"
    ],
-   "walk_hotel": 21,
+   "walk_hotel": 20,
    "dishes": [
     [
      "玉子三明治",
@@ -1103,7 +1103,7 @@
    "src": [
     "蒙特利尔美食（1）（2）"
    ],
-   "walk_hotel": 7,
+   "walk_hotel": 8,
    "dishes": [
     [
      "抹茶霜淇淋",
@@ -1131,7 +1131,7 @@
    "src": [
     "McGill周边美食合集②（2023）"
    ],
-   "walk_hotel": 8,
+   "walk_hotel": 9,
    "dishes": [
     [
      "鰻魚飯",
@@ -1327,7 +1327,7 @@
     "bento"
    ],
    "walk": 13,
-   "walk_hotel": 19
+   "walk_hotel": 18
   },
   {
    "name": "強記 Keung Kee",
@@ -1355,7 +1355,7 @@
    "area": "city",
    "tags": [],
    "walk": 18,
-   "walk_hotel": 23
+   "walk_hotel": 22
   },
   {
    "name": "Monarque",
@@ -1387,7 +1387,7 @@
    "area": "city",
    "tags": [],
    "walk": 19,
-   "walk_hotel": 21
+   "walk_hotel": 20
   },
   {
    "name": "Amigo 老友記",
@@ -1415,7 +1415,7 @@
    "area": "city",
    "tags": [],
    "walk": 20,
-   "walk_hotel": 25
+   "walk_hotel": 23
   },
   {
    "name": "Schwartz's Deli",
@@ -1471,7 +1471,7 @@
    "area": "city",
    "tags": [],
    "walk": 25,
-   "walk_hotel": 28
+   "walk_hotel": 26
   },
   {
    "name": "Modavie",
@@ -1499,7 +1499,7 @@
    "area": "city",
    "tags": [],
    "walk": 26,
-   "walk_hotel": 30
+   "walk_hotel": 28
   },
   {
    "name": "BeaverTails（老港）",
@@ -1523,7 +1523,7 @@
    "area": "city",
    "tags": [],
    "walk": 28,
-   "walk_hotel": 32
+   "walk_hotel": 31
   },
   {
    "name": "Ibéricos",
@@ -1547,7 +1547,7 @@
    "area": "city",
    "tags": [],
    "walk": 36,
-   "walk_hotel": 41
+   "walk_hotel": 42
   },
   {
    "name": "La Banquise",
@@ -1627,7 +1627,7 @@
    "area": "city",
    "tags": [],
    "walk": 42,
-   "walk_hotel": 45
+   "walk_hotel": 46
   },
   {
    "name": "St-Viateur Bagel",
@@ -1655,7 +1655,7 @@
    "area": "city",
    "tags": [],
    "walk": 48,
-   "walk_hotel": 50
+   "walk_hotel": 51
   }
  ],
  "checked": "2026-11-09"

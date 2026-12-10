@@ -152,6 +152,11 @@
     .chips.scroll .chip { flex: 0 0 auto; } }
   .map { height: 420px; border-radius: 16px; border: 1px solid var(--line); margin: 8px 0; z-index: 0; }
   @media (max-width: 720px) { .map { height: 300px; } }
+  .gmap { margin: 8px 0; }
+  .gmap iframe { display: block; width: 100%; height: 420px; border: 1px solid var(--line); border-radius: 16px; }
+  @media (max-width: 720px) { .gmap iframe { height: 300px; } }
+  .gmap .gbar { margin-bottom: 8px; }
+  .gmap .gfoot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin-top: 6px; font-size: .85rem; }
   .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .78rem; color: var(--muted); }
   .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: -1px; }
   .sq { border-radius: 2px; }
@@ -347,9 +352,8 @@
     <article class="chap hl" id="t-move">
       <div class="glyph"><div class="num">04</div><div class="big">移</div><div class="kicker">AIRPORT ⇄ HOTEL</div></div>
       <div class="body"><h2>🚕 機場 ⇄ 飯店：配合 1/5 和 2/2 的時間</h2><p class="lead">機場在市區西邊約 20 公里，飯店在 Peel 街、Peel 地鐵站旁。你搭的是 Air Canada，所以除了計程車和 747，還能用 <b>Air Canada City Shuttle</b>（市中心 Palais des congrès ⇄ 機場，CA$9＋稅，只限 Air Canada 旅客）。</p>
-        <div id="map-trip" class="map" role="region" aria-label="機場到飯店交通地圖"></div>
-        <div class="legend" id="trip-legend"></div>
-        <p class="note">點地圖上的標記可以看說明和 Google Maps 連結。線條是示意，實際路線請點 Google Maps。</p>
+        <div id="map-trip" class="gmap" role="region" aria-label="機場到飯店交通地圖"></div>
+        <p class="note">點上面的按鈕切換路段，地圖顯示 Google 的實際路線；手機上點「在 Google Maps 開啟」直接導航。City Shuttle 是 Air Canada 自己的巴士，Google 查不到班次，地圖用開車路線示意。</p>
         <div class="stats"><div class="stat"><b>CA$49.45</b><span>計程車 機場→市中心固定價（5–23 點）</span></div><div class="stat"><b>CA$9</b><span>AC City Shuttle（＋稅）</span></div><div class="stat"><b>CA$11.25</b><span>747 用的 24 小時票</span></div></div>
         <ul class="items">
           <li><h3>🛬 1/5（二）抵達：時間表</h3><p><b>17:00</b> 落地 → <b>17:15–18:30</b> 走到入境大廳、自助機、邊境官員 → 如果被請去移民櫃台辦 Visitor Record，<b>再加 1–3 小時</b>（小紅書 2026 年有人排了 3 小時）→ 領行李出關，大約 <b>18:30–21:00</b>。這時天已黑、常在零下，<b>推薦直接搭計程車</b>，大約 30–40 分鐘到飯店。</p></li>
@@ -488,7 +492,7 @@
       <div class="glyph"><div class="num">01</div><div class="big">校</div><div class="kicker">CAMPUS MAP</div></div>
       <div class="body"><h2>🗺️ 常去的地方</h2><p class="lead">飯店到化學館走路約 6 分鐘，但 <b>Peel 街是蒙特婁最陡的路之一</b>，下雪結冰時很滑。</p>
         <div id="map-campus" class="map" role="region" aria-label="McGill 校園地圖"></div>
-        <p class="note">點標記看說明和 Google Maps 連結。</p>
+        <p class="note">點標記看說明；🧭 按鈕在手機上直接開 Google Maps 導航（從飯店出發）。</p>
         <ul class="items">
           <li><h3>Otto Maass 化學館</h3><p>801 Sherbrooke St W。化學系所在。系辦在 322 室：報到、交門禁申請表都在這裡。</p><div class="pins"><a class="pin" href="https://www.google.com/maps/search/?api=1&amp;query=Otto+Maass+%E5%8C%96%E5%AD%B8%E9%A4%A8+801+Sherbrooke+St+W+Montreal" target="_blank" rel="noopener">📍 Google Maps ↗</a></div></li>
           <li><h3>Schulich 理工圖書館</h3><p>809 Sherbrooke St W（Macdonald-Stewart 大樓）。就在化學館隔壁，理工科期刊與書。</p><div class="pins"><a class="pin" href="https://www.google.com/maps/search/?api=1&amp;query=Schulich+%E7%90%86%E5%B7%A5%E5%9C%96%E6%9B%B8%E9%A4%A8+809+Sherbrooke+St+W%EF%BC%88Macdonald-Stewart+%E5%A4%A7%E6%A8%93%EF%BC%89+Montreal" target="_blank" rel="noopener">📍 Google Maps ↗</a></div></li>
@@ -617,7 +621,7 @@
     <div id="map-food" class="map" role="region" aria-label="美食地圖"></div>
     <div class="legend">
       <span><i class="dot sq" style="background:var(--red)"></i>化學館</span>
-      <span><i class="dot sq" style="background:var(--ink)"></i>Le Cantlie</span>
+      <span><i class="dot sq" style="background:var(--ink)"></i>Residence Inn</span>
       <span><i class="dot" style="background:var(--food)"></i>附近餐廳</span>
       <span><i class="dot" style="background:var(--city)"></i>市區必吃</span>
       <span><i class="dot" style="background:var(--bento)"></i>便當・熟食</span>
@@ -625,13 +629,13 @@
     <p class="note">推薦餐點來自小紅書筆記與 Google Maps「熱門餐點」；紅字是筆記或菜單上的價格，「人均」是 Google Maps 使用者回報的每人花費。價格未含稅和小費。</p>
     <div class="tablewrap"><table id="t-food">
       <thead><tr><th data-k="name">店名 ↕</th><th>類型</th><th>推薦餐點・價格</th><th data-k="price">人均</th>
-        <th data-k="rating">Google ↕</th><th data-k="walk">化學館 ↕</th><th data-k="walk_hotel">Le Cantlie ↕</th><th>重點</th></tr></thead><tbody></tbody>
+        <th data-k="rating">Google ↕</th><th data-k="walk">化學館 ↕</th><th data-k="walk_hotel">飯店 ↕</th><th>重點</th></tr></thead><tbody></tbody>
     </table></div>
     <div class="cards" id="c-food"></div>
   </section>
   <section id="v-grocery" hidden>
     <div class="sechead"><div class="kicker">Groceries</div><h2>超市：買菜、熟食、日用品</h2>
-      <p>市中心 15 家，依離 Le Cantlie 步行時間排序；每家寫了特色商品、適合買什麼和注意事項。</p></div>
+      <p>市中心 15 家，依離飯店（Residence Inn）步行時間排序；每家寫了特色商品、適合買什麼和注意事項。</p></div>
     <div class="tipbox" id="g-tips"></div>
     <div class="chips scroll" id="g-filters"></div>
     <div id="map-grocery" class="map" role="region" aria-label="超市地圖"></div>
@@ -671,7 +675,7 @@
       <div class="body"><h2>🗺️ 飯店和化學館附近的醫院、診所、藥局</h2><p class="lead">有保險的話<b>先打保險公司的醫療專線</b>，由對方安排醫院比較不用先付錢。下面是自己去的時候可以參考的地點，價格是 McGill Wellness Hub 列的國際病人收費，可能變動。</p>
         <div id="map-health" class="map" role="region" aria-label="附近醫院、診所、藥局地圖"></div>
         <div class="legend" id="health-legend"></div>
-        <p class="note">點地圖標記可以看說明和 Google Maps 連結。</p>
+        <p class="note">點地圖標記看說明；🧭 按鈕在手機上直接開 Google Maps 導航（從飯店出發）。</p>
         <h3 style="margin:18px 0 6px">🏥 急診醫院</h3>
         <ul class="items">
           <li><h3>Montreal General Hospital（MUHC）</h3><p>1650 Cedar Ave。離化學館最近的大醫院，24 小時急診（英語為主）。在皇家山坡上，從飯店搭計程車約 5–10 分鐘。</p>
@@ -812,7 +816,7 @@
       </ol></div>
   </section>
 </main>
-<footer>Last updated 2026-11-09 · 地圖 © OpenStreetMap contributors · <a href="https://github.com/Ashur5457/McGrillChemVisitingScholar">GitHub</a></footer>
+<footer>Last updated 2026-11-09 · 地圖 © OpenStreetMap contributors、Google Maps · <a href="https://github.com/Ashur5457/McGrillChemVisitingScholar">GitHub</a></footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
@@ -822,7 +826,39 @@ const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).
 const gmap = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
 const pin = (label, q) => `<a class="pin" href="${gmap(q)}" target="_blank" rel="noopener">📍 ${esc(label)} ↗</a>`;
 const walkTxt = m => m > 25 ? "搭車" : `步行 ~${m} 分`;
-const CHEM = { lat: 45.5047721, lng: -73.5742034 }, HOTEL = { lat: 45.501435, lng: -73.57664 };
+const CHEM = { lat: 45.5047721, lng: -73.5742034 }, HOTEL = { lat: 45.501465, lng: -73.57542 };
+const CHEM_Q = "Otto Maass Chemistry Building McGill", HOTEL_Q = "Residence Inn Montreal Downtown 2045 Rue Peel";
+
+/* Google directions: one walk-vs-transit rule for every 🧭 button */
+const km = (a, b) => { const r = x => x * Math.PI / 180, dLat = r(b.lat - a.lat), dLng = r(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h)); };
+const legMode = (a, b) => km(a, b) < 1.5 ? "walking" : "transit";
+const gdir = (o, d, m) => "https://www.google.com/maps/dir/?api=1&origin=" + encodeURIComponent(o)
+  + "&destination=" + encodeURIComponent(d) + "&travelmode=" + m;
+/* a leg: { label, from, to, mode }, from/to are Google search queries */
+const leg = (label, from, to, mode) => ({ label, from, to, mode });
+const fromHotel = (name, q, ll) => leg(`🏨 飯店 → ${name}`, HOTEL_Q, q, legMode(HOTEL, ll));
+const navPin = (label, l) => `<a class="pin" href="${gdir(l.from, l.to, l.mode)}" target="_blank" rel="noopener">🧭 ${esc(label)} ↗</a>`;
+/* embedded Google route (keyless, unofficial output=embed) with one button per leg */
+const DIRFLG = { walking: "w", transit: "r", driving: "d" };
+const gembed = l => `https://www.google.com/maps?saddr=${encodeURIComponent(l.from)}&daddr=${encodeURIComponent(l.to)}`
+  + `&dirflg=${DIRFLG[l.mode]}&hl=zh-TW&output=embed`;
+function gview(id, legs) {
+  const box = $("#" + id);
+  box.innerHTML = `<div class="chips scroll gbar">${legs.map((l, i) =>
+    `<button type="button" class="chip" data-leg="${i}">${esc(l.label)}</button>`).join("")}</div>
+    <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google 地圖"></iframe>
+    <div class="gfoot"><b></b><a class="pin" target="_blank" rel="noopener">在 Google Maps 開啟 ↗</a></div>`;
+  const go = l => {
+    box.querySelector("iframe").src = gembed(l);
+    box.querySelector(".gfoot b").textContent = l.label;
+    box.querySelector(".gfoot a").href = gdir(l.from, l.to, l.mode);
+    box.querySelectorAll("[data-leg]").forEach(b => b.setAttribute("aria-pressed", legs[b.dataset.leg] === l));
+  };
+  box.addEventListener("click", e => { const b = e.target.closest("[data-leg]"); if (b) go(legs[b.dataset.leg]); });
+  go(legs[0]);
+}
 const DATA = {};
 const load = n => DATA[n] ? Promise.resolve(DATA[n]) : fetch(`data/${n}.json`, { cache: "no-cache" }).then(r => r.json()).then(j => (DATA[n] = j));
 
@@ -864,15 +900,24 @@ function focusOn(map, markers, name, mapId) {
 function clickToFocus(el, sel, fn) { el.addEventListener("click", e => { if (e.target.closest("a")) return;
   const r = e.target.closest(sel); if (r) fn(r.dataset.name); }); }
 
+/* static <li><h3>name</h3> lists: append a 🧭 button to the item whose name a leg ends at */
+function addNav(sec, legs) {
+  const by = new Map(legs.map(l => [l.label.replace("🏨 飯店 → ", ""), l]));
+  document.querySelectorAll(`${sec} li`).forEach(li => { const l = by.get(li.querySelector("h3")?.textContent); if (!l) return;
+    if (!li.querySelector(".pins")) li.insertAdjacentHTML("beforeend", '<div class="pins"></div>');
+    li.querySelector(".pins").insertAdjacentHTML("beforeend", navPin("飯店 → 這裡", l)); });
+}
 INIT.health = () => {
   const P = [["mgh", "er", "Montreal General Hospital（MUHC）", "1650 Cedar Ave", 45.4969, -73.5885, "離化學館最近的大醫院，24 小時急診（英語為主）。在皇家山坡上，從飯店搭計程車約 5–10 分鐘。"], ["glen", "er", "Royal Victoria Hospital – MUHC Glen site", "1001 Décarie Blvd", 45.4727, -73.6015, "McGill 體系的大型醫院，24 小時急診，橘線 Vendôme 站直通。"], ["chum", "er", "CHUM（蒙特婁大學醫院中心）", "1051 Rue Sanguinet", 45.5109, -73.5571, "市中心東邊的大型醫院，24 小時急診，以法語為主。"], ["crea", "clinic", "Crea-Med 私人診所", "2055 Rue Mansfield", 45.5033, -73.5737, "離飯店最近。要先打電話預約，看病 CA$120 起。"], ["promed", "clinic", "Promed 醫療中心", "1250 Rue Mansfield, 3F", 45.4997, -73.5697, "週一到五 8–16 點，先打電話。國際病人 CA$140，只收現金。"], ["metro", "clinic", "Metro-Medic 醫療中心", "2020 Boul. Robert-Bourassa, Suite 1920", 45.503, -73.5697, "先打電話。國際病人 CA$170。"], ["enroute", "clinic", "Clinique Médicale en Route", "150 Rue Sainte-Catherine O", 45.5079, -73.564, "每天 8–21 點，晚上也能看，要收費。"], ["westmount", "clinic", "Medical Westmount", "1 Westmount Square, Tower 1, Suite C-180", 45.4867, -73.5877, "週末也開（9–17 點），先打電話。國際病人 CA$200。"], ["phx", "pharm", "Pharmaprix（Ste-Catherine／Peel）", "1120 Rue Sainte-Catherine O", 45.4995078, -73.573083, "離飯店走路約 6 分鐘，每天 9–22 點。成藥、保養品都有，藥師諮詢免費。"], ["jc", "pharm", "Jean Coutu（Centre Eaton）", "705 Rue Sainte-Catherine O", 45.5032, -73.5705, "在 McGill 站旁的 Eaton 購物中心裡，下雪天走地下城就到。"], ["phx24", "pharm", "Pharmaprix Queen Mary（24 小時）", "5122 Ch. de la Côte-des-Neiges", 45.4949, -73.623, "半夜要買藥時用。小紅書 2026-11 分享寫 24 小時，出發前先打電話確認。"]];
   const C = { er: "--red", clinic: "--city", pharm: "--bento" };
   const map = MAPS.health = baseMap("map-health", CHEM, 13);
   P.forEach(([, k, n, a, la, ln, d]) => L.circleMarker([la, ln], { radius: 8, color: "#fff", weight: 2, fillColor: css(C[k]), fillOpacity: 1 }).addTo(map)
-    .bindPopup(`<b>${esc(n)}</b><br>${esc(a)}<br>${esc(d)}<br><a href="${gmap(n.split("（")[0] + " " + a + " Montreal")}" target="_blank" rel="noopener">Google Maps ↗</a>`));
+    .bindPopup(`<b>${esc(n)}</b><br>${esc(a)}<br>${esc(d)}<br><a href="${gmap(n.split("（")[0] + " " + a + " Montreal")}" target="_blank" rel="noopener">Google Maps ↗</a>`
+      + ` · ${navPin("飯店 → 這裡", fromHotel(n, n.split("（")[0] + " " + a + " Montreal", { lat: la, lng: ln }))}`));
   square([45.501465, -73.57542], css("--ink"), "<b>🏨 Residence Inn</b><br>2045 Rue Peel", map);
   square([CHEM.lat, CHEM.lng], css("--red"), "<b>🧪 Otto Maass 化學館</b>", map);
   map.fitBounds(P.map(p => [p[4], p[5]]), { padding: [24, 24] });
+  addNav("#h-near", P.map(([, , n, a, la, ln]) => fromHotel(n, n.split("（")[0] + " " + a + " Montreal", { lat: la, lng: ln })));
   $("#health-legend").innerHTML = [["--red", "急診醫院"], ["--city", "私人診所"], ["--bento", "藥局"], ["--ink", "飯店"]]
     .map(([c, t]) => `<span><i class="dot" style="background:var(${c})"></i>${t}</span>`).join("");
 };
@@ -880,38 +925,25 @@ INIT.campus = () => {
   const P = [["chem", "Otto Maass 化學館", "801 Sherbrooke St W", 45.5047721, -73.5742034, "化學系所在。系辦在 322 室：報到、交門禁申請表都在這裡。"], ["schulich", "Schulich 理工圖書館", "809 Sherbrooke St W（Macdonald-Stewart 大樓）", 45.5049, -73.5752, "就在化學館隔壁，理工科期刊與書。"], ["redpath", "McLennan-Redpath 圖書館", "3459 McTavish St", 45.503, -73.5761, "總圖，自習空間多；遇到凍雨等惡劣天氣也可能關閉。"], ["hr", "McGill HR 櫃台（ID 卡）", "680 Sherbrooke St W, Suite 1520", 45.5059, -73.5722, "員工在這裡領 McGill ID 卡（平日 8:30–16:30）。訪問學者能不能辦要先問系辦。"], ["gym", "McGill 運動中心", "475 Pine Ave W", 45.5102, -73.5809, "健身房、泳池。付費使用，訪問學者適用哪個價位要問櫃台。"]];
   const map = MAPS.campus = baseMap("map-campus", CHEM, 16);
   P.forEach(([k, n, a, la, ln, d]) => {
-    const html = `<b>${esc(n)}</b><br>${esc(a)}<br>${esc(d)}<br><a href="${gmap(n.split("（")[0] + " " + a + " Montreal")}" target="_blank" rel="noopener">Google Maps ↗</a>`;
+    const l = fromHotel(n, n.split("（")[0] + " " + a + " Montreal", { lat: la, lng: ln });
+    const html = `<b>${esc(n)}</b><br>${esc(a)}<br>${esc(d)}<br><a href="${gmap(l.to)}" target="_blank" rel="noopener">Google Maps ↗</a> · ${navPin("飯店 → 這裡", l)}`;
     k === "chem" ? square([la, ln], css("--red"), html, map)
       : L.circleMarker([la, ln], { radius: 8, color: "#fff", weight: 2, fillColor: css("--city"), fillOpacity: 1 }).addTo(map).bindPopup(html);
   });
   square([45.501465, -73.57542], css("--ink"), "<b>🏨 Residence Inn</b><br>2045 Rue Peel", map);
   map.fitBounds([...P.map(p => [p[3], p[4]]), [45.501465, -73.57542]], { padding: [24, 24] });
+  addNav("#c-map", P.map(([, n, a, la, ln]) => fromHotel(n, n.split("（")[0] + " " + a + " Montreal", { lat: la, lng: ln })));
 };
 INIT.trip = () => {
-  const gq = q => `<a href="${gmap(q)}" target="_blank" rel="noopener">Google Maps ↗</a>`;
-  const P = {
-    yulArr: [45.4573, -73.7508, "✈️ YUL 入境大廳", "出關後：<b>Door 23</b> 計程車排班、<b>Door 28</b> 747 公車站牌（售票機在國際線入境大廳）", "Montreal-Trudeau International Airport international arrivals"],
-    yulDep: [45.4583, -73.7488, "✈️ YUL 出發層 Door 7", "Air Canada City Shuttle 上下車處（往返 Palais des congrès）；2/2 計程車也停出發層", "Montreal-Trudeau International Airport departures"],
-    p4: [45.4560, -73.7462, "🚗 P4 停車樓", "Uber／Lyft 上車處；Door 20 有免費接駁車", "YUL P4 parking Montreal-Trudeau"],
-    lg: [45.4829, -73.5799, "🚇 Lionel-Groulx 站", "747 ⇄ 地鐵轉乘：747 站牌在 <b>Avenue Atwater 出口</b>旁。去程搭綠線往 <b>Honoré-Beaugrand</b>，回程往 <b>Angrignon</b>", "Lionel-Groulx metro station Montreal"],
-    peel: [45.5009, -73.5749, "🚇 Peel 站（綠線）", "離飯店走路幾分鐘", "Peel metro station Montreal"],
-    rl: [45.4978, -73.5696, "🚌 747：René-Lévesque／Peel", "747 市中心的站。往飯店沿 Peel 街往北上坡約 700 m", "Boulevard René-Lévesque Ouest et Rue Peel Montreal"],
-    pal: [45.5038, -73.5605, "🚌 Palais des congrès", "Air Canada City Shuttle 市中心站（CA$9＋稅，只限 Air Canada 旅客）", "Palais des congrès de Montréal"],
-    hotel: [45.501465, -73.57542, "🏨 Residence Inn（2045 Rue Peel）", "已訂 1/5–2/2，16:00 入住、12:00 退房", "Residence Inn Montreal Downtown 2045 Rue Peel"],
-    chem: [CHEM.lat, CHEM.lng, "🧪 Otto Maass 化學館", "801 Sherbrooke St W", "Otto Maass Chemistry Building McGill"],
-  };
-  const map = MAPS.trip = baseMap("map-trip", CHEM, 11);
-  const pop = ([, , t, d, q]) => `<b>${t}</b><br>${d}<br>${gq(q)}`;
-  const color = { yulArr: "--red", yulDep: "--red", p4: "--muted", lg: "--bento", peel: "--bento", rl: "--food", pal: "--city", hotel: "--ink", chem: "--red" };
-  Object.entries(P).forEach(([k, p]) => (k === "hotel" || k === "chem" ? square([p[0], p[1]], css(color[k]), pop(p), map)
-    : L.circleMarker([p[0], p[1]], { radius: 8, color: "#fff", weight: 2, fillColor: css(color[k]) || "#555", fillOpacity: 1 }).addTo(map).bindPopup(pop(p))));
-  const line = (keys, c, dash) => L.polyline(keys.map(k => [P[k][0], P[k][1]]), { color: css(c) || "#555", weight: 4, opacity: .8, dashArray: dash }).addTo(map);
-  line(["yulArr", "lg"], "--food"); line(["lg", "rl"], "--food", "2 8");
-  line(["lg", "peel"], "--bento"); line(["rl", "hotel"], "--muted", "2 6");
-  line(["yulDep", "pal"], "--city", "10 6"); line(["yulArr", "hotel"], "--ink", "1 10");
-  map.fitBounds(Object.values(P).map(p => [p[0], p[1]]), { padding: [24, 24] });
-  const dot = (c, t, dash) => `<span><i class="dot" style="background:var(${c})${dash ? ";opacity:.6" : ""}"></i>${t}</span>`;
-  $("#trip-legend").innerHTML = dot("--food", "747 公車") + dot("--bento", "地鐵綠線") + dot("--city", "AC City Shuttle") + dot("--ink", "計程車（直達）") + dot("--muted", "步行");
+  const YUL = "Montreal-Trudeau International Airport YUL", PAL = "Palais des congrès de Montréal";
+  gview("map-trip", [
+    leg("🚌 747＋🚇 地鐵：機場 → 飯店", YUL, HOTEL_Q, "transit"),
+    leg("🚕 計程車：機場 → 飯店", YUL, HOTEL_Q, "driving"),
+    leg("🚐 AC City Shuttle：機場 → Palais des congrès", YUL, PAL, "driving"),
+    leg("🚶 747 René-Lévesque／Peel 站 → 飯店", "Boulevard René-Lévesque Ouest et Rue Peel Montreal", HOTEL_Q, "walking"),
+    leg("🚶 飯店 → 化學館", HOTEL_Q, CHEM_Q, "walking"),
+    leg("🚕 2/2 飯店 → 機場", HOTEL_Q, YUL, "driving"),
+    leg("🚌 2/2 飯店 → 機場（大眾運輸）", HOTEL_Q, YUL, "transit")]);
 };
 
 /* guide */
@@ -953,7 +985,8 @@ INIT.lodging = async () => {
     p.rednote && `<a href="${p.rednote}" target="_blank" rel="noopener">📕 小紅書 ↗</a>`].filter(Boolean).join(" · ");
   const S = p => p.short || {};
   const price = p => p.price ? `CA$${p.price}／晚` : "待查";
-  const mapBtn = p => `<button type="button" class="pin mapbtn" data-map="${esc(p.name)}">🗺️ 地圖</button>`;
+  const toChem = p => leg(`${p.name} → 🧪 化學館`, p.name + " " + p.addr + " Montreal", CHEM_Q, legMode(p, C));
+  const mapBtn = p => navPin("這裡 → 化學館", toChem(p)) + `<button type="button" class="pin mapbtn" data-map="${esc(p.name)}">🗺️ 地圖</button>`;
   /* three detail blocks, shared by the table's expand row and the phone cards */
   const DETAIL = [
     ["💰 價格明細", p => `<p>${esc(p.memo)}</p><div class="stays">${(Array.isArray(p.stays) ? p.stays : []).map(([n, v]) => `<span>${esc(n)}</span><b>${esc(v)}</b>`).join("")}</div>
@@ -962,7 +995,7 @@ INIT.lodging = async () => {
     ["🛎️ 完整設施", p => `<ul>${(Array.isArray(p.facilities) ? p.facilities : []).map(f => `<li>${esc(f)}</li>`).join("")}</ul>`]];
   const markers = new Map();
   PLACES.forEach(p => markers.set(p.name, L.circleMarker([p.lat, p.lng], { radius: p.rank <= 2 ? 10 : 8, color: "#fff", weight: 2, fillColor: COLOR[p.rank], fillOpacity: .95 })
-    .addTo(map).bindPopup(`<b>${esc(p.name)}</b><br>${esc(p.addr)}<br>🚶 約 ${p.walk} 分｜${esc(price(p))}｜🍳 ${esc(S(p).kitchen || p.kitchen)}<br>${esc(p.note || p.memo)}<br>${links(p)}`)));
+    .addTo(map).bindPopup(`<b>${esc(p.name)}</b><br>${esc(p.addr)}<br>🚶 約 ${p.walk} 分｜${esc(price(p))}｜🍳 ${esc(S(p).kitchen || p.kitchen)}<br>${esc(p.note || p.memo)}<br>${links(p)} · ${navPin("這裡 → 化學館", toChem(p))}`)));
   const render = list => {
     $("#t-lodging tbody").innerHTML = list.map(p => { const s = S(p); return `<tr class="lmain" data-name="${esc(p.name)}">
       <td><span class="tag ${TAG[p.rank][1]}">${TAG[p.rank][0]}</span></td>
@@ -1002,27 +1035,28 @@ INIT.food = async () => {
     ["🍰 甜點・麵包", r => ["甜點", "麵包"].includes(r.cat)], ["🧋 飲料", r => r.cat === "飲料"], ["🍺 酒吧", r => r.cat === "酒吧"],
     ["🍱 便當・熟食", isB], ["🚇 市區必吃", r => r.area === "city"]];
   const q = r => r.name.replace(/（.*?）/g, " ") + " " + r.addr + " Montreal";
+  const navs = r => navPin("化學館 → 這裡", leg(r.name, CHEM_Q, q(r), legMode(CHEM, r))) + navPin("飯店 → 這裡", fromHotel(r.name, q(r), r));
   const map = MAPS.food = baseMap("map-food", { lat: 45.5035, lng: -73.572 }, 14);
   square([CHEM.lat, CHEM.lng], css("--red"), "<b>🧪 化學館</b>", map);
-  square([HOTEL.lat, HOTEL.lng], css("--ink"), "<b>🏨 Le Cantlie Suites</b>", map);
+  square([HOTEL.lat, HOTEL.lng], css("--ink"), "<b>🏨 Residence Inn</b>", map);
   const dishes = r => (r.dishes || []).map(([n, p]) => `<div class="dish">${esc(n)}${p ? ` <b>${esc(p)}</b>` : ""}</div>`).join("");
   const tags = r => (r.area === "city" ? '<span class="tag t-city">市區必吃</span> ' : "")
     + (isB(r) ? '<span class="tag t-bento">便當</span>' : "");
   const markers = new Map();
   all.forEach(r => markers.set(r.name, L.circleMarker([r.lat, r.lng], { radius: 7, color: "#fff", weight: 1.5, fillColor: color(r), fillOpacity: .95 }).addTo(map)
-    .bindPopup(`<b>${esc(r.name)}</b><br><span class="small">${esc(r.cuisine)}｜${esc(r.addr)}</span>${dishes(r)}${r.price ? `人均 ${esc(r.price)}<br>` : ""}${esc(r.note)}<br>${pin("Google Maps", q(r))}`)));
+    .bindPopup(`<b>${esc(r.name)}</b><br><span class="small">${esc(r.cuisine)}｜${esc(r.addr)}</span>${dishes(r)}${r.price ? `人均 ${esc(r.price)}<br>` : ""}${esc(r.note)}<br>${pin("Google Maps", q(r))}${navs(r)}`)));
   let pred = FILTERS[0][1];
   const render = list => {
     $("#t-food tbody").innerHTML = list.map(r => `<tr data-name="${esc(r.name)}">
-      <td><div class="name">${esc(r.name)}</div><div class="small">${esc(r.addr)}</div>${pin("Google Maps", q(r))}</td>
+      <td><div class="name">${esc(r.name)}</div><div class="small">${esc(r.addr)}</div><div class="pins">${pin("Google Maps", q(r))}${navs(r)}</div></td>
       <td>${esc(r.cat)}・${esc(r.cuisine)}<br>${tags(r)}</td><td>${dishes(r) || "—"}</td><td class="small">${esc(r.price || "—")}</td>
       <td>${esc(r.rating || "—")}</td><td>${r.walk > 25 ? "搭車" : "~" + r.walk + " 分"}</td><td>${r.walk_hotel > 25 ? "搭車" : "~" + r.walk_hotel + " 分"}</td>
       <td class="small">${esc(r.note)}</td></tr>`).join("");
     $("#c-food").innerHTML = list.map(r => `<article class="pcard" data-name="${esc(r.name)}">
       ${tags(r)}<h3>${esc(r.name)}</h3>
       <div class="row"><span>${esc(r.cat)}・${esc(r.cuisine)}</span>${r.rating ? `<span>⭐ ${esc(r.rating)}</span>` : ""}${r.price ? `<span>💴 人均 ${esc(r.price)}</span>` : ""}</div>
-      <div class="row"><span>🧪 化學館 ${walkTxt(r.walk)}</span><span>🏨 Le Cantlie ${walkTxt(r.walk_hotel)}</span></div>
-      ${dishes(r)}<p>${esc(r.note)}</p><div class="pins">${pin(r.addr, q(r))}</div></article>`).join("");
+      <div class="row"><span>🧪 化學館 ${walkTxt(r.walk)}</span><span>🏨 飯店 ${walkTxt(r.walk_hotel)}</span></div>
+      ${dishes(r)}<p>${esc(r.note)}</p><div class="pins">${pin(r.addr, q(r))}${navs(r)}</div></article>`).join("");
   };
   const rows = () => all.filter(pred);
   const resort = sortable($("#t-food"), rows, render, "walk");
@@ -1049,24 +1083,25 @@ INIT.grocery = async () => {
   $("#g-tips").innerHTML = `<h3>🛒 買菜重點</h3><ul>${g.tips.map(([t, src]) => `<li>${esc(t)}${sups(src)}</li>`).join("")}</ul>`;
   const map = MAPS.grocery = baseMap("map-grocery", { lat: 45.497, lng: -73.574 }, 14);
   square([CHEM.lat, CHEM.lng], css("--red"), "<b>🧪 化學館</b>", map);
-  square([HOTEL.lat, HOTEL.lng], css("--ink"), "<b>🏨 Le Cantlie Suites</b>", map);
+  square([HOTEL.lat, HOTEL.lng], css("--ink"), "<b>🏨 Residence Inn</b>", map);
   const q = s => s.name.replace(/（.*?）/g, " ") + " " + s.addr.replace(/（.*?）/g, "") + " Montreal";
+  const hl = s => fromHotel(s.name, q(s), s);
   const markers = new Map();
   g.stores.forEach(s => markers.set(s.name, L.circleMarker([s.lat, s.lng], { radius: 8, color: "#fff", weight: 2, fillColor: kc(s), fillOpacity: .95 })
-    .addTo(map).bindPopup(`<b>${esc(s.name)}</b><br>${esc(s.kind)}｜${esc(s.hours)}<br>${esc(s.lead)}<br>${pin("Google Maps", q(s))}`)));
+    .addTo(map).bindPopup(`<b>${esc(s.name)}</b><br>${esc(s.kind)}｜${esc(s.hours)}<br>${esc(s.lead)}<br>${pin("Google Maps", q(s))}${navPin("飯店 → 這裡", hl(s))}`)));
   const seen = new Map(); g.stores.forEach(s => seen.set(s.kind, kc(s)));
-  $("#g-legend").innerHTML = `<span><i class="dot sq" style="background:var(--red)"></i>化學館</span><span><i class="dot sq" style="background:var(--ink)"></i>Le Cantlie</span>`
+  $("#g-legend").innerHTML = `<span><i class="dot sq" style="background:var(--red)"></i>化學館</span><span><i class="dot sq" style="background:var(--ink)"></i>Residence Inn</span>`
     + [...seen].map(([k, c]) => `<span><i class="dot" style="background:${c}"></i>${esc(k)}</span>`).join("");
   const card = s => `<article class="shop" style="--c:${kc(s)}" data-name="${esc(s.name)}">
     <span class="tag" style="background:color-mix(in srgb, ${kc(s)} 16%, transparent);color:${kc(s)}">${esc(s.kind)}</span>
     ${s.tags.includes("bento") ? '<span class="tag t-bento">熟食・便當</span>' : ""}
     <h3>${esc(s.name)}</h3><div class="zh">${esc(s.addr)}</div>
     <div class="row"><span>⭐ ${esc(s.rating)}</span><span>💰 ${esc(s.price)}</span><span>🕒 ${esc(s.hours)}</span></div>
-    <div class="row"><span>🏨 Le Cantlie ${walkTxt(s.walk_hotel)}</span><span>🧪 化學館 ${walkTxt(s.walk)}</span></div>
+    <div class="row"><span>🏨 飯店 ${walkTxt(s.walk_hotel)}</span><span>🧪 化學館 ${walkTxt(s.walk)}</span></div>
     <p class="lead">${esc(s.lead)}${sups(s.src)}</p>
     <ul>${s.highlights.map(h => `<li>${esc(h)}</li>`).join("")}</ul>
     <dl><dt>適合買</dt><dd>${esc(s.best)}</dd><dt>注意</dt><dd>${esc(s.caution)}</dd></dl>
-    <div class="pins">${pin("在 Google Maps 查看", q(s))}</div></article>`;
+    <div class="pins">${pin("在 Google Maps 查看", q(s))}${navPin("飯店 → 這裡", hl(s))}</div></article>`;
   let pred = GROUPS[0][1];
   const render = () => { $("#g-shops").innerHTML = g.stores.filter(pred).map(card).join("");
     markers.forEach((m, n) => pred(g.stores.find(x => x.name === n)) ? m.addTo(map) : m.remove()); };
