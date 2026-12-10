@@ -1,6 +1,6 @@
 # 🛒 McGill 化學館附近超市
 
-2026-11-09 查核（小紅書、網路、Google Maps 評論）。依離 Le Cantlie 步行時間排序。🍱＝有熟食／便當。
+2026-11-09 查核（小紅書、網路、Google Maps 評論）。依離飯店（Residence Inn）步行時間排序。🍱＝有熟食／便當。
 
 互動地圖 👉 [生存攻略網站・超市分頁](https://ashur5457.github.io/McGrillChemVisitingScholar/#grocery)
 
@@ -11,9 +11,51 @@
 - 酒要到 SAQ 買，超市只有啤酒和部分葡萄酒。[^4]
 - 晚上買便當：Bonjour、Marché Korea、Newon 壽司櫃、Provigo 熟食；Too Good To Go 也有超市盲盒。[^5]
 
+## Pharmaprix（Ste-Catherine）
+
+藥妝店 ・ ⭐ 3.6 (330) ・ 💰 $$ ・ 🕒 每天 9:00–22:00 ・ 飯店 ~5 分 ・ 化學館 ~10 分
+
+📍 [1120 Ste-Catherine O](https://www.google.com/maps/search/?api=1&query=Pharmaprix+1120+Ste-Catherine+O+Montreal)
+
+加拿大連鎖藥妝（魁北克以外叫 Shoppers Drug Mart），化妝品、成藥、日用品都有。[^2][^6]
+
+- 化妝保養品、成藥、維他命
+- 日用品、零食
+- PC Optimum 集點，搭配 App 優惠
+
+**適合買**：感冒藥、保養品、日用品　**注意**：藥局櫃台排隊久；店員評價兩極
+
+## SAQ Express（Ste-Catherine／Stanley）
+
+酒類專賣 ・ ⭐ 4.3 (1,227) ・ 💰 $$ ・ 🕒 週一至三 12:00–22:00，週四至日 11:00–22:00 ・ 飯店 ~5 分 ・ 化學館 ~10 分
+
+📍 [1176 Ste-Catherine O](https://www.google.com/maps/search/?api=1&query=SAQ+Express+1176+Ste-Catherine+O+Montreal)
+
+魁北克的烈酒和葡萄酒由 SAQ 專賣；超市只賣啤酒和部分葡萄酒。[^4][^6]
+
+- 威士忌、琴酒等烈酒
+- 魁北克冰酒（伴手禮）
+- 葡萄酒、啤酒
+
+**適合買**：買酒、冰酒伴手禮　**注意**：店面小；Express 店開到晚上 10 點
+
+## Dollarama（Promenades Cathédrale）
+
+生活百貨 ・ ⭐ 4.2 (331) ・ 💰 $ ・ 🕒 平日 8:00–21:00，週六 9:00–19:00，週日 10:00–19:00 ・ 飯店 ~8 分 ・ 化學館 ~7 分
+
+📍 [625 Ste-Catherine O](https://www.google.com/maps/search/?api=1&query=Dollarama+625+Ste-Catherine+O+Montreal)
+
+加拿大版大創／一元店，從 McGill 地鐵站地下直通。[^7][^6]
+
+- 衣架、清潔用品、廚房小物
+- 零食、飲料、泡麵
+- 文具、節慶小禮物
+
+**適合買**：剛入住時一次買齊生活小物　**注意**：商品不能試用、不能換貨
+
 ## Provigo（Canadiens-de-Montréal） 🍱
 
-大型連鎖超市 ・ ⭐ 4.0 (2,283) ・ 💰 $$ ・ 🕒 平日 7:00–21:00，週末 8:00–21:00 ・ Le Cantlie ~12 分 ・ 化學館 ~16 分
+大型連鎖超市 ・ ⭐ 4.0 (2,283) ・ 💰 $$ ・ 🕒 平日 7:00–21:00，週末 8:00–21:00 ・ 飯店 ~11 分 ・ 化學館 ~16 分
 
 📍 [1275 Av. des Canadiens-de-Montréal #200](https://www.google.com/maps/search/?api=1&query=Provigo+1275+Av.+des+Canadiens-de-Montr%C3%A9al+%23200+Montreal)
 
@@ -28,11 +70,11 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## Marché Newon 興旺（Downtown） 🍱
 
-華人超市 ・ ⭐ 4.1 (1,702) ・ 💰 $ ・ 🕒 每天 9:00–21:00 ・ Le Cantlie ~13 分 ・ 化學館 ~20 分
+華人超市 ・ ⭐ 4.1 (1,702) ・ 💰 $ ・ 🕒 每天 9:00–21:00 ・ 飯店 ~14 分 ・ 化學館 ~20 分
 
 📍 [1616 Ste-Catherine O #302](https://www.google.com/maps/search/?api=1&query=March%C3%A9+Newon+%E8%88%88%E6%97%BA+1616+Ste-Catherine+O+%23302+Montreal)
 
-市中心最齊全的亞洲超市，不開車也能大採購。[^7][^8][^6]
+市中心最齊全的亞洲超市，不開車也能大採購。[^8][^9][^6]
 
 - 中日韓越印食材、零食、速凍食品
 - 少見的肉品：豬尾、豬耳、豬腳、牛小排
@@ -44,7 +86,7 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## Marché Korea（Downtown） 🍱
 
-韓國超市 ・ ⭐ 4.6 (944) ・ 💰 $$ ・ 🕒 週一至六 10:00–21:00，週日 11:00–19:00 ・ Le Cantlie ~15 分 ・ 化學館 ~22 分
+韓國超市 ・ ⭐ 4.6 (944) ・ 💰 $$ ・ 🕒 週一至六 10:00–21:00，週日 11:00–19:00 ・ 飯店 ~16 分 ・ 化學館 ~22 分
 
 📍 [1829 Ste-Catherine O](https://www.google.com/maps/search/?api=1&query=March%C3%A9+Korea+1829+Ste-Catherine+O+Montreal)
 
@@ -60,11 +102,11 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## Metro Avenue du Parc
 
-大型連鎖超市 ・ ⭐ 4.0 (1,167) ・ 💰 $$ ・ 🕒 每天 8:00–22:00 ・ Le Cantlie ~16 分 ・ 化學館 ~10 分
+大型連鎖超市 ・ ⭐ 4.0 (1,167) ・ 💰 $$ ・ 🕒 每天 8:00–22:00 ・ 飯店 ~16 分 ・ 化學館 ~10 分
 
 📍 [3575 Av. du Parc（Galeries du Parc 地下）](https://www.google.com/maps/search/?api=1&query=Metro+Avenue+du+Parc+3575+Av.+du+Parc+Montreal)
 
-離 McGill 最近的大型超市，在地下商場裡。[^2][^5][^9][^6]
+離 McGill 最近的大型超市，在地下商場裡。[^2][^5][^10][^6]
 
 - 有機與冷凍食品選擇多
 - Metro 有 Too Good To Go 蔬果袋（CA$7.99）和 FoodHero 打折
@@ -74,11 +116,11 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## Supermarché PA du Fort
 
-平價超市 ・ ⭐ 4.3 (3,834) ・ 💰 $ ・ 🕒 每天 8:00–22:30 ・ Le Cantlie ~18 分 ・ 化學館 ~25 分
+平價超市 ・ ⭐ 4.3 (3,834) ・ 💰 $ ・ 🕒 每天 8:00–22:30 ・ 飯店 ~19 分 ・ 化學館 ~25 分
 
 📍 [1420 rue du Fort](https://www.google.com/maps/search/?api=1&query=Supermarch%C3%A9+PA+du+Fort+1420+rue+du+Fort+Montreal)
 
-小紅書公認比 Metro／IGA 便宜的獨立超市，蔬果最划算。[^2][^3][^10][^6]
+小紅書公認比 Metro／IGA 便宜的獨立超市，蔬果最划算。[^2][^3][^11][^6]
 
 - 蔬菜水果：便宜又新鮮，評論常見「沒看過的蔬果」也有
 - 起司：價格好、選擇多
@@ -90,7 +132,7 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## Marché Sheng Tang 盛唐 🍱
 
-華人超市 ・ ⭐ 4.0 (105) ・ 💰 $ ・ 🕒 每天 10:00–20:30 ・ Le Cantlie ~18 分 ・ 化學館 ~25 分
+華人超市 ・ ⭐ 4.0 (105) ・ 💰 $ ・ 🕒 每天 10:00–20:30 ・ 飯店 ~19 分 ・ 化學館 ~25 分
 
 📍 [1425 rue du Fort](https://www.google.com/maps/search/?api=1&query=March%C3%A9+Sheng+Tang+%E7%9B%9B%E5%94%90+1425+rue+du+Fort+Montreal)
 
@@ -105,7 +147,7 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## Bonjour Supermarché 你好 🍱
 
-華人超市 ・ ⭐ 4.5 (229) ・ 💰 $ ・ 🕒 每天 10:00–20:30 ・ Le Cantlie ~18 分 ・ 化學館 ~25 分
+華人超市 ・ ⭐ 4.5 (229) ・ 💰 $ ・ 🕒 每天 10:00–20:30 ・ 飯店 ~19 分 ・ 化學館 ~25 分
 
 📍 [2070 De Maisonneuve O](https://www.google.com/maps/search/?api=1&query=Bonjour+Supermarch%C3%A9+%E4%BD%A0%E5%A5%BD+2070+De+Maisonneuve+O+Montreal)
 
@@ -119,7 +161,7 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## IGA Place Desjardins
 
-大型連鎖超市 ・ ⭐ 4.0 (2,813) ・ 💰 $$ ・ 🕒 每天 7:00–23:00 ・ Le Cantlie ~20 分 ・ 化學館 ~15 分
+大型連鎖超市 ・ ⭐ 4.0 (2,813) ・ 💰 $$ ・ 🕒 每天 7:00–23:00 ・ 飯店 ~19 分 ・ 化學館 ~15 分
 
 📍 [5 Place Desjardins](https://www.google.com/maps/search/?api=1&query=IGA+Place+Desjardins+5+Place+Desjardins+Montreal)
 
@@ -134,11 +176,11 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## Adonis Downtown
 
-中東・地中海超市 ・ ⭐ 3.8 (2,613) ・ 💰 $ ・ 🕒 每天 8:00–22:00 ・ Le Cantlie ~22 分 ・ 化學館 搭車
+中東・地中海超市 ・ ⭐ 3.8 (2,613) ・ 💰 $ ・ 🕒 每天 8:00–22:00 ・ 飯店 ~22 分 ・ 化學館 搭車
 
 📍 [2173 Ste-Catherine O](https://www.google.com/maps/search/?api=1&query=Adonis+Downtown+2173+Ste-Catherine+O+Montreal)
 
-以中東食材起家（Metro 集團旗下），小紅書說比 Metro／IGA 便宜。[^2][^11][^6]
+以中東食材起家（Metro 集團旗下），小紅書說比 Metro／IGA 便宜。[^2][^12][^6]
 
 - 果仁蜜餅（baklava）等中東甜點
 - 堅果、香料、麵包烘焙
@@ -149,11 +191,11 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## G&D Supermarket
 
-華人超市（唐人街） ・ ⭐ 4.0 (844) ・ 💰 $ ・ 🕒 每天 9:00–21:00 ・ Le Cantlie ~24 分 ・ 化學館 ~19 分
+華人超市（唐人街） ・ ⭐ 4.0 (844) ・ 💰 $ ・ 🕒 每天 9:00–21:00 ・ 飯店 ~23 分 ・ 化學館 ~19 分
 
 📍 [1006 Saint-Laurent](https://www.google.com/maps/search/?api=1&query=G%26D+Supermarket+1006+Saint-Laurent+Montreal)
 
-唐人街的亞洲超市，小紅書稱「家樂福」，入口在蘭州拉麵店裡。[^7][^8][^6]
+唐人街的亞洲超市，小紅書稱「家樂福」，入口在蘭州拉麵店裡。[^8][^9][^6]
 
 - 泡麵種類多到吃不完
 - 中式乾貨、調味料、冷凍食品
@@ -164,7 +206,7 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## Segal's Market
 
-平價老市場 ・ ⭐ 4.5 (1,797) ・ 💰 $ ・ 🕒 週一至五 9:30–20:30，週六至 20:00，週日休 ・ Le Cantlie 搭車 ・ 化學館 ~23 分
+平價老市場 ・ ⭐ 4.5 (1,797) ・ 💰 $ ・ 🕒 週一至五 9:30–20:30，週六至 20:00，週日休 ・ 飯店 搭車 ・ 化學館 ~23 分
 
 📍 [4001 Saint-Laurent](https://www.google.com/maps/search/?api=1&query=Segal%27s+Market+4001+Saint-Laurent+Montreal)
 
@@ -177,51 +219,9 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 **適合買**：去 Schwartz's 吃完順便採買　**注意**：週日休；週六下午人很多；肉和乳製品選擇少
 
-## Pharmaprix（Ste-Catherine）
-
-藥妝店 ・ ⭐ 3.6 (330) ・ 💰 $$ ・ 🕒 每天 9:00–22:00 ・ Le Cantlie ~6 分 ・ 化學館 ~10 分
-
-📍 [1120 Ste-Catherine O](https://www.google.com/maps/search/?api=1&query=Pharmaprix+1120+Ste-Catherine+O+Montreal)
-
-加拿大連鎖藥妝（魁北克以外叫 Shoppers Drug Mart），化妝品、成藥、日用品都有。[^2][^6]
-
-- 化妝保養品、成藥、維他命
-- 日用品、零食
-- PC Optimum 集點，搭配 App 優惠
-
-**適合買**：感冒藥、保養品、日用品　**注意**：藥局櫃台排隊久；店員評價兩極
-
-## SAQ Express（Ste-Catherine／Stanley）
-
-酒類專賣 ・ ⭐ 4.3 (1,227) ・ 💰 $$ ・ 🕒 週一至三 12:00–22:00，週四至日 11:00–22:00 ・ Le Cantlie ~6 分 ・ 化學館 ~10 分
-
-📍 [1176 Ste-Catherine O](https://www.google.com/maps/search/?api=1&query=SAQ+Express+1176+Ste-Catherine+O+Montreal)
-
-魁北克的烈酒和葡萄酒由 SAQ 專賣；超市只賣啤酒和部分葡萄酒。[^4][^6]
-
-- 威士忌、琴酒等烈酒
-- 魁北克冰酒（伴手禮）
-- 葡萄酒、啤酒
-
-**適合買**：買酒、冰酒伴手禮　**注意**：店面小；Express 店開到晚上 10 點
-
-## Dollarama（Promenades Cathédrale）
-
-生活百貨 ・ ⭐ 4.2 (331) ・ 💰 $ ・ 🕒 平日 8:00–21:00，週六 9:00–19:00，週日 10:00–19:00 ・ Le Cantlie ~10 分 ・ 化學館 ~7 分
-
-📍 [625 Ste-Catherine O](https://www.google.com/maps/search/?api=1&query=Dollarama+625+Ste-Catherine+O+Montreal)
-
-加拿大版大創／一元店，從 McGill 地鐵站地下直通。[^12][^6]
-
-- 衣架、清潔用品、廚房小物
-- 零食、飲料、泡麵
-- 文具、節慶小禮物
-
-**適合買**：剛入住時一次買齊生活小物　**注意**：商品不能試用、不能換貨
-
 ## Marché Atwater 阿特沃特市場
 
-室內農夫市場 ・ ⭐ 4.6 (12,823) ・ 💰 $$$ ・ 🕒 平日 9:00–18:00，週末 9:00–17:00 ・ Le Cantlie 搭車 ・ 化學館 搭車
+室內農夫市場 ・ ⭐ 4.6 (12,823) ・ 💰 $$$ ・ 🕒 平日 9:00–18:00，週末 9:00–17:00 ・ 飯店 搭車 ・ 化學館 搭車
 
 📍 [138 Av. Atwater](https://www.google.com/maps/search/?api=1&query=March%C3%A9+Atwater+%E9%98%BF%E7%89%B9%E6%B2%83%E7%89%B9%E5%B8%82%E5%A0%B4+138+Av.+Atwater+Montreal)
 
@@ -236,9 +236,9 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 
 ## 🚇 要搭車的大型華人超市
 
-- **[T&T 大統華（Saint-Laurent）](https://www.google.com/maps/search/?api=1&query=T%26T+Supermarket+300+Avenue+Sainte-Croix+Saint-Laurent)**：大型亞洲連鎖超市，熟食烘焙和中日韓零食都齊。小紅書 2026-03 實測同一籃菜 CA$58.13，和世紀並列最便宜。[^7][^1]
-- **[C&T 世紀（Brossard）](https://www.google.com/maps/search/?api=1&query=March%C3%A9+C%26T+8200+Boulevard+Taschereau+Brossard)**：小紅書實測最便宜（CA$58.07），白菜、排骨、豬蹄、魚蝦值得買，每週特價。在南岸，要搭 REM。[^7][^1]
-- **[金發 Kim Phat（Jarry）](https://www.google.com/maps/search/?api=1&query=Kim+Phat+3733+Rue+Jarry+Est+Montreal)**：老牌亞洲超市，亞洲蔬菜、肉類海鮮、東南亞調料；小紅書說只有這裡買得到牛腱。[^7][^12]
+- **[T&T 大統華（Saint-Laurent）](https://www.google.com/maps/search/?api=1&query=T%26T+Supermarket+300+Avenue+Sainte-Croix+Saint-Laurent)**：大型亞洲連鎖超市，熟食烘焙和中日韓零食都齊。小紅書 2026-03 實測同一籃菜 CA$58.13，和世紀並列最便宜。[^8][^1]
+- **[C&T 世紀（Brossard）](https://www.google.com/maps/search/?api=1&query=March%C3%A9+C%26T+8200+Boulevard+Taschereau+Brossard)**：小紅書實測最便宜（CA$58.07），白菜、排骨、豬蹄、魚蝦值得買，每週特價。在南岸，要搭 REM。[^8][^1]
+- **[金發 Kim Phat（Jarry）](https://www.google.com/maps/search/?api=1&query=Kim+Phat+3733+Rue+Jarry+Est+Montreal)**：老牌亞洲超市，亞洲蔬菜、肉類海鮮、東南亞調料；小紅書說只有這裡買得到牛腱。[^8][^7]
 
 ## 📚 資料來源
 
@@ -248,10 +248,10 @@ Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近
 [^4]: [小紅書：我在蒙村買伴手禮（2026-09）](https://www.rednote.com/discovery/item/6abce15e000000001b020f63)
 [^5]: [Too Good To Go × Metro（2024-04）](https://www.toogoodtogo.com/en-ca/press/metro-and-too-good-to-go-join-forces-to-reduce-food-waste-and-lower-grocery-bills-for-quebecers)
 [^6]: [Google Maps 店家資訊與評論（2026-11-09 查詢）](https://www.google.com/maps)
-[^7]: [小紅書：蒙城華人超市大合集 9 家（2026-10）](https://www.rednote.com/discovery/item/6adbb8eb000000002403a01c)
-[^8]: [McGill 國際學生處：亞洲超市](https://www.mcgill.ca/internationalstudents/once-here/additional-resources/ethnic-groceries)
-[^9]: [Narcity：FoodHero 在 Metro 上線](https://www.narcity.com/aubaines/ca/qc/lapplication-foodhero-au-qubec-est-disponible-dans-prs-dune-centaine-de-metro)
-[^10]: [Market Report：Supermarché PA rue du Fort 參觀](https://marketreportblog.com/2018/05/look-inside-supermarche-pa-1420-rue-du.html)
-[^11]: [Wikipedia：Marché Adonis](https://en.wikipedia.org/wiki/March%C3%A9_Adonis)
-[^12]: [小紅書：蒙特婁大學附近 6 家超市測評（2025-08）](https://www.rednote.com/discovery/item/68a863c9000000001b0338cb)
+[^7]: [小紅書：蒙特婁大學附近 6 家超市測評（2025-08）](https://www.rednote.com/discovery/item/68a863c9000000001b0338cb)
+[^8]: [小紅書：蒙城華人超市大合集 9 家（2026-10）](https://www.rednote.com/discovery/item/6adbb8eb000000002403a01c)
+[^9]: [McGill 國際學生處：亞洲超市](https://www.mcgill.ca/internationalstudents/once-here/additional-resources/ethnic-groceries)
+[^10]: [Narcity：FoodHero 在 Metro 上線](https://www.narcity.com/aubaines/ca/qc/lapplication-foodhero-au-qubec-est-disponible-dans-prs-dune-centaine-de-metro)
+[^11]: [Market Report：Supermarché PA rue du Fort 參觀](https://marketreportblog.com/2018/05/look-inside-supermarche-pa-1420-rue-du.html)
+[^12]: [Wikipedia：Marché Adonis](https://en.wikipedia.org/wiki/March%C3%A9_Adonis)
 [^13]: [小紅書：讓人回味無窮的網紅優格（2026-08）](https://www.rednote.com/discovery/item/6a87bbf8000000003100f745)

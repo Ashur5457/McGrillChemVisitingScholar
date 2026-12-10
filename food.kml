@@ -301,6 +301,21 @@
   <Folder>
     <name>超市・日用品</name>
     <Placemark>
+      <name>Pharmaprix（Ste-Catherine）</name>
+      <description>1120 Ste-Catherine O｜｜加拿大連鎖藥妝（魁北克以外叫 Shoppers Drug Mart），化妝品、成藥、日用品都有。</description>
+      <Point><coordinates>-73.573083,45.4995078,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>SAQ Express（Ste-Catherine／Stanley）</name>
+      <description>1176 Ste-Catherine O｜｜魁北克的烈酒和葡萄酒由 SAQ 專賣；超市只賣啤酒和部分葡萄酒。</description>
+      <Point><coordinates>-73.573517,45.499011,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Dollarama（Promenades Cathédrale）</name>
+      <description>625 Ste-Catherine O｜｜加拿大版大創／一元店，從 McGill 地鐵站地下直通。</description>
+      <Point><coordinates>-73.569419,45.50336,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>Provigo（Canadiens-de-Montréal）</name>
       <description>1275 Av. des Canadiens-de-Montréal #200｜｜Loblaw 集團超市，熟食區是重點，在中央車站和 Bell Centre 附近。</description>
       <Point><coordinates>-73.570662,45.496439,0</coordinates></Point>
@@ -354,21 +369,6 @@
       <name>Segal's Market</name>
       <description>4001 Saint-Laurent｜｜1927 年開到現在的平價老店，在 Schwartz's 隔壁。</description>
       <Point><coordinates>-73.5788495,45.5168692,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>Pharmaprix（Ste-Catherine）</name>
-      <description>1120 Ste-Catherine O｜｜加拿大連鎖藥妝（魁北克以外叫 Shoppers Drug Mart），化妝品、成藥、日用品都有。</description>
-      <Point><coordinates>-73.573083,45.4995078,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>SAQ Express（Ste-Catherine／Stanley）</name>
-      <description>1176 Ste-Catherine O｜｜魁北克的烈酒和葡萄酒由 SAQ 專賣；超市只賣啤酒和部分葡萄酒。</description>
-      <Point><coordinates>-73.573517,45.499011,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>Dollarama（Promenades Cathédrale）</name>
-      <description>625 Ste-Catherine O｜｜加拿大版大創／一元店，從 McGill 地鐵站地下直通。</description>
-      <Point><coordinates>-73.569419,45.50336,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Marché Atwater 阿特沃特市場</name>

@@ -28,6 +28,84 @@
  ],
  "stores": [
   {
+   "name": "Pharmaprix（Ste-Catherine）",
+   "zh": "Pharmaprix",
+   "kind": "藥妝店",
+   "addr": "1120 Ste-Catherine O",
+   "lat": 45.4995078,
+   "lng": -73.573083,
+   "hours": "每天 9:00–22:00",
+   "price": "$$",
+   "rating": "3.6 (330)",
+   "lead": "加拿大連鎖藥妝（魁北克以外叫 Shoppers Drug Mart），化妝品、成藥、日用品都有。",
+   "highlights": [
+    "化妝保養品、成藥、維他命",
+    "日用品、零食",
+    "PC Optimum 集點，搭配 App 優惠"
+   ],
+   "best": "感冒藥、保養品、日用品",
+   "caution": "藥局櫃台排隊久；店員評價兩極",
+   "src": [
+    "rn-save",
+    "gmaps-reviews"
+   ],
+   "tags": [],
+   "walk": 10,
+   "walk_hotel": 5
+  },
+  {
+   "name": "SAQ Express（Ste-Catherine／Stanley）",
+   "zh": "SAQ",
+   "kind": "酒類專賣",
+   "addr": "1176 Ste-Catherine O",
+   "lat": 45.499011,
+   "lng": -73.573517,
+   "hours": "週一至三 12:00–22:00，週四至日 11:00–22:00",
+   "price": "$$",
+   "rating": "4.3 (1,227)",
+   "lead": "魁北克的烈酒和葡萄酒由 SAQ 專賣；超市只賣啤酒和部分葡萄酒。",
+   "highlights": [
+    "威士忌、琴酒等烈酒",
+    "魁北克冰酒（伴手禮）",
+    "葡萄酒、啤酒"
+   ],
+   "best": "買酒、冰酒伴手禮",
+   "caution": "店面小；Express 店開到晚上 10 點",
+   "src": [
+    "rn-gift",
+    "gmaps-reviews"
+   ],
+   "tags": [],
+   "walk": 10,
+   "walk_hotel": 5
+  },
+  {
+   "name": "Dollarama（Promenades Cathédrale）",
+   "zh": "Dollarama",
+   "kind": "生活百貨",
+   "addr": "625 Ste-Catherine O",
+   "lat": 45.50336,
+   "lng": -73.569419,
+   "hours": "平日 8:00–21:00，週六 9:00–19:00，週日 10:00–19:00",
+   "price": "$",
+   "rating": "4.2 (331)",
+   "lead": "加拿大版大創／一元店，從 McGill 地鐵站地下直通。",
+   "highlights": [
+    "衣架、清潔用品、廚房小物",
+    "零食、飲料、泡麵",
+    "文具、節慶小禮物"
+   ],
+   "best": "剛入住時一次買齊生活小物",
+   "caution": "商品不能試用、不能換貨",
+   "src": [
+    "rn-6shops",
+    "gmaps-reviews"
+   ],
+   "tags": [],
+   "walk": 7,
+   "walk_hotel": 8
+  },
+  {
    "name": "Provigo（Canadiens-de-Montréal）",
    "zh": "Provigo",
    "kind": "大型連鎖超市",
@@ -53,7 +131,7 @@
     "bento"
    ],
    "walk": 16,
-   "walk_hotel": 12
+   "walk_hotel": 11
   },
   {
    "name": "Marché Newon 興旺（Downtown）",
@@ -84,7 +162,7 @@
     "bento"
    ],
    "walk": 20,
-   "walk_hotel": 13
+   "walk_hotel": 14
   },
   {
    "name": "Marché Korea（Downtown）",
@@ -113,7 +191,7 @@
     "bento"
    ],
    "walk": 22,
-   "walk_hotel": 15
+   "walk_hotel": 16
   },
   {
    "name": "Metro Avenue du Parc",
@@ -171,7 +249,7 @@
    ],
    "tags": [],
    "walk": 25,
-   "walk_hotel": 18
+   "walk_hotel": 19
   },
   {
    "name": "Marché Sheng Tang 盛唐",
@@ -199,7 +277,7 @@
     "bento"
    ],
    "walk": 25,
-   "walk_hotel": 18
+   "walk_hotel": 19
   },
   {
    "name": "Bonjour Supermarché 你好",
@@ -226,7 +304,7 @@
     "bento"
    ],
    "walk": 25,
-   "walk_hotel": 18
+   "walk_hotel": 19
   },
   {
    "name": "IGA Place Desjardins",
@@ -252,7 +330,7 @@
    ],
    "tags": [],
    "walk": 15,
-   "walk_hotel": 20
+   "walk_hotel": 19
   },
   {
    "name": "Adonis Downtown",
@@ -308,7 +386,7 @@
    ],
    "tags": [],
    "walk": 19,
-   "walk_hotel": 24
+   "walk_hotel": 23
   },
   {
    "name": "Segal's Market",
@@ -335,84 +413,6 @@
    "tags": [],
    "walk": 23,
    "walk_hotel": 28
-  },
-  {
-   "name": "Pharmaprix（Ste-Catherine）",
-   "zh": "Pharmaprix",
-   "kind": "藥妝店",
-   "addr": "1120 Ste-Catherine O",
-   "lat": 45.4995078,
-   "lng": -73.573083,
-   "hours": "每天 9:00–22:00",
-   "price": "$$",
-   "rating": "3.6 (330)",
-   "lead": "加拿大連鎖藥妝（魁北克以外叫 Shoppers Drug Mart），化妝品、成藥、日用品都有。",
-   "highlights": [
-    "化妝保養品、成藥、維他命",
-    "日用品、零食",
-    "PC Optimum 集點，搭配 App 優惠"
-   ],
-   "best": "感冒藥、保養品、日用品",
-   "caution": "藥局櫃台排隊久；店員評價兩極",
-   "src": [
-    "rn-save",
-    "gmaps-reviews"
-   ],
-   "tags": [],
-   "walk": 10,
-   "walk_hotel": 6
-  },
-  {
-   "name": "SAQ Express（Ste-Catherine／Stanley）",
-   "zh": "SAQ",
-   "kind": "酒類專賣",
-   "addr": "1176 Ste-Catherine O",
-   "lat": 45.499011,
-   "lng": -73.573517,
-   "hours": "週一至三 12:00–22:00，週四至日 11:00–22:00",
-   "price": "$$",
-   "rating": "4.3 (1,227)",
-   "lead": "魁北克的烈酒和葡萄酒由 SAQ 專賣；超市只賣啤酒和部分葡萄酒。",
-   "highlights": [
-    "威士忌、琴酒等烈酒",
-    "魁北克冰酒（伴手禮）",
-    "葡萄酒、啤酒"
-   ],
-   "best": "買酒、冰酒伴手禮",
-   "caution": "店面小；Express 店開到晚上 10 點",
-   "src": [
-    "rn-gift",
-    "gmaps-reviews"
-   ],
-   "tags": [],
-   "walk": 10,
-   "walk_hotel": 6
-  },
-  {
-   "name": "Dollarama（Promenades Cathédrale）",
-   "zh": "Dollarama",
-   "kind": "生活百貨",
-   "addr": "625 Ste-Catherine O",
-   "lat": 45.50336,
-   "lng": -73.569419,
-   "hours": "平日 8:00–21:00，週六 9:00–19:00，週日 10:00–19:00",
-   "price": "$",
-   "rating": "4.2 (331)",
-   "lead": "加拿大版大創／一元店，從 McGill 地鐵站地下直通。",
-   "highlights": [
-    "衣架、清潔用品、廚房小物",
-    "零食、飲料、泡麵",
-    "文具、節慶小禮物"
-   ],
-   "best": "剛入住時一次買齊生活小物",
-   "caution": "商品不能試用、不能換貨",
-   "src": [
-    "rn-6shops",
-    "gmaps-reviews"
-   ],
-   "tags": [],
-   "walk": 7,
-   "walk_hotel": 10
   },
   {
    "name": "Marché Atwater 阿特沃特市場",

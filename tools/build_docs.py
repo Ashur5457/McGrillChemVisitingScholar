@@ -29,7 +29,7 @@ def walk(m):
 def food_md():
     near = [r for r in food["restaurants"] if r["area"] == "near"]
     city = [r for r in food["restaurants"] if r["area"] == "city"]
-    head = "| 店名 | 類型 | 推薦餐點・價格 | 人均 | Google | 化學館 | Le Cantlie | 重點 |\n|---|---|---|---|---|---|---|---|\n"
+    head = "| 店名 | 類型 | 推薦餐點・價格 | 人均 | Google | 化學館 | 飯店 | 重點 |\n|---|---|---|---|---|---|---|---|\n"
     row = lambda r: (f"| [**{r['name']}**]({gq(r)})<br>{r['addr']} | {r['cat']}・{r['cuisine']} | {dishes(r)} | {r.get('price') or '—'} "
                      f"| {r.get('rating') or '—'} | {walk(r['walk'])} | {walk(r['walk_hotel'])} | {r['note']}{' 🍱' if 'bento' in r.get('tags', []) else ''} |\n")
     out = ["# 🍜 McGill 化學館附近與蒙特婁：餐廳\n\n超市請看 [grocery.md](grocery.md)。\n\n",
@@ -80,13 +80,13 @@ def grocery_md():
             out += f"[^{order.index(i) + 1}]"
         return out
     out = ["# 🛒 McGill 化學館附近超市\n\n",
-           f"{grocery['checked']} 查核（小紅書、網路、Google Maps 評論）。依離 Le Cantlie 步行時間排序。🍱＝有熟食／便當。\n\n",
+           f"{grocery['checked']} 查核（小紅書、網路、Google Maps 評論）。依離飯店（Residence Inn）步行時間排序。🍱＝有熟食／便當。\n\n",
            "互動地圖 👉 [生存攻略網站・超市分頁](https://ashur5457.github.io/McGrillChemVisitingScholar/#grocery)\n\n## 💡 買菜重點\n\n"]
     out += [f"- {t}{refs(src)}\n" for t, src in grocery["tips"]]
     for s in grocery["stores"]:
         q = GM + quote_plus(s["name"].split("（")[0] + " " + s["addr"].split("（")[0] + " Montreal")
         out.append(f"\n## {s['name']}{' 🍱' if 'bento' in s['tags'] else ''}\n\n"
-                   f"{s['kind']} ・ ⭐ {s['rating']} ・ 💰 {s['price']} ・ 🕒 {s['hours']} ・ Le Cantlie {walk(s['walk_hotel'])} ・ 化學館 {walk(s['walk'])}\n\n"
+                   f"{s['kind']} ・ ⭐ {s['rating']} ・ 💰 {s['price']} ・ 🕒 {s['hours']} ・ 飯店 {walk(s['walk_hotel'])} ・ 化學館 {walk(s['walk'])}\n\n"
                    f"📍 [{s['addr']}]({q})\n\n{s['lead']}{refs(s['src'])}\n\n")
         out += [f"- {h}\n" for h in s["highlights"]]
         out.append(f"\n**適合買**：{s['best']}　**注意**：{s['caution']}\n")
