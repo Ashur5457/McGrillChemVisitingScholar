@@ -846,7 +846,7 @@ const gembed = l => `https://www.google.com/maps?saddr=${encodeURIComponent(l.fr
   + `&dirflg=${DIRFLG[l.mode]}&hl=zh-TW&output=embed`;
 function gview(id, legs) {
   const box = $("#" + id);
-  box.innerHTML = `<div class="chips scroll gbar">${legs.map((l, i) =>
+  box.innerHTML = `<div class="chips gbar">${legs.map((l, i) =>
     `<button type="button" class="chip" data-leg="${i}">${esc(l.label)}</button>`).join("")}</div>
     <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google 地圖"></iframe>
     <div class="gfoot"><b></b><a class="pin" target="_blank" rel="noopener">在 Google Maps 開啟 ↗</a></div>`;
