@@ -108,6 +108,12 @@ Igloofest、LUMINO、渥太華 Winterlude、魁北克冬季嘉年華的 2027 日
 
 👉 [`docs/health.md`](docs/health.md)
 
+## 🎬 論文解說影片
+
+三篇電池正極論文的中文解說影片，每支 3 到 4 分鐘：鎳要加多少、P2 和 O3 的比較、讓機器學習挑配方。
+
+👉 [`videos/`](videos/README.md)
+
 ## 🛂 入境小抄
 
 短期到加拿大大學做研究的通用重點 👉 [`docs/immigration.md`](docs/immigration.md)
@@ -129,6 +135,7 @@ McGrillChemVisitingScholar/
 │   └── fun.json         # 遊玩：祭典、週末、博物館、渥太華、多倫多
 ├── tools/
 │   └── build_docs.py    # 從 data/ 重新產生 docs/*.md 和 food.kml
+├── videos/              # 論文解說影片（mp4）和出處
 └── docs/
     ├── trip.md          # 已訂機票＋住宿的權益與注意事項
     ├── guide.md         # 生存攻略（Markdown 版）
